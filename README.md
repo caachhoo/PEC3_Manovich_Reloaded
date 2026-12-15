@@ -32,9 +32,9 @@ Para entender los dos casos es importante distinguir entre multimedia e hibridac
 
 **Text-Based Editing · Adobe · 2023**
 
-Cuando he trabajado en producción audiovisual y hemos necesitado localizar una frase concreta de una entrevista, normalmente la anotábamos en la hoja de script (donde registrábamos información sobre la grabación). Si no, teníamos que buscarla manualmente durante el montaje, recordando más o menos en qué momento del vídeo se decía.
+En mi experiencia en producción audiovisual, cuando necesitábamos localizar una frase concreta de una entrevista, normalmente la anotábamos en la hoja de script, donde registrábamos información sobre la grabación. Si no, teníamos que buscarla manualmente durante el montaje, recordando más o menos en qué momento del vídeo se decía.
 
-En 2021, Adobe incorporó Speech to Text a Premiere Pro, una función que convierte lo que se dice en un vídeo en texto y facilita la creación de subtítulos ([Philpott, 2021](https://blog.adobe.com/en/publish/2021/07/20/speech-to-text-available-now-in-premiere-pro)). Dos años después, en abril de 2023, presentó Text-Based Editing, que permite utilizar esa transcripción para editar el propio vídeo ([Philpott, 2023](https://blog.adobe.com/en/publish/2023/04/13/nab-2023-introducing-text-based-editing-premiere-pro-properties-panel-after-effects-more)). Aunque Premiere ya existía cuando Manovich publicó su libro, en este caso me centro en esta nueva forma de edición.
+En 2021, Adobe incorporó Speech to Text a Premiere Pro, una función que convierte lo que se dice en un vídeo en texto (una transcripción) y facilita la creación de subtítulos ([Philpott, 2021](https://blog.adobe.com/en/publish/2021/07/20/speech-to-text-available-now-in-premiere-pro)). Dos años después, en abril de 2023, presentó Text-Based Editing, que permite utilizar esa transcripción para editar el propio vídeo ([Philpott, 2023](https://blog.adobe.com/en/publish/2023/04/13/nab-2023-introducing-text-based-editing-premiere-pro-properties-panel-after-effects-more)). Aunque Premiere ya existía cuando Manovich publicó su libro, en este caso me centro en esta nueva forma de edición.
 
 #### ¿Qué cambia en la función del texto?
 
@@ -44,7 +44,7 @@ Considero que hay una diferencia importante entre generar unos subtítulos y pod
 
 #### ¿Qué ocurrió durante la prueba?
 
-Para comprobar cómo funciona, utilicé un vídeo de diez segundos generado con Gemini (Veo 3.1). En la primera transcripción, al seleccionar una frase, Premiere marcaba el fragmento del vídeo correspondiente. Después activé la edición basada en texto y eliminé una frase, dejando el montaje en 7,33 segundos. A continuación hice la prueba al revés: eliminé un clip directamente desde la línea de tiempo y la transcripción también cambió. El vídeo quedó en 2,75 segundos. Así pude comprobar que la conexión funciona en ambos sentidos. Estas cifras indican la duración del vídeo en cada momento, no el tiempo que tardé en editarlo.
+Para comprobar cómo funciona, utilicé un vídeo de diez segundos generado con Gemini (Veo 3.1). En la primera transcripción, al seleccionar una frase, Premiere marcaba el fragmento del vídeo correspondiente. Después activé la edición basada en texto y eliminé una frase, dejando el montaje en 7,33 segundos. A continuación hice la prueba al revés: eliminé un fragmento directamente desde la línea de tiempo, donde organizamos los vídeos y audios del montaje, y la transcripción también cambió. El vídeo quedó en 2,75 segundos. Así pude comprobar que la conexión funciona en ambos sentidos. Estas cifras indican la duración del vídeo en cada momento, no el tiempo que tardé en editarlo.
 
 | Operación | Duración | Evidencia |
 | :--- | ---: | :--- |
@@ -88,7 +88,7 @@ Apple presentó Math Notes el 10 de junio de 2024 junto con iPadOS 18. Esta herr
 
 En «La ampliabilidad permanente», Manovich (2013) explica que el software permite incorporar nuevas posibilidades a los medios sin tener que modificar el dispositivo físico. También diferencia la apariencia de un medio de las funciones que puede llegar a tener en «Comparación entre apariencia y función». Estas ideas ayudan a entender por qué una nota puede parecerse a un cuaderno convencional y, al mismo tiempo, funcionar como una calculadora. He tenido en cuenta la orientación del profesor para analizar Math Notes como una superherramienta.
 
-Una de las cosas que más me ha gustado es poder escribir las operaciones con el dedo. Me parece una manera más natural de utilizar la tecnología porque, al fin y al cabo, estamos escribiendo como lo haríamos sobre un papel con un bolígrafo o un lápiz, solo que esta vez lo hacemos sobre una pantalla. Creo que Math Notes reúne funciones de varias herramientas, pero lo interesante es que puede ofrecer más posibilidades que cada una de ellas por separado.
+Poder escribir las operaciones con el dedo me ha parecido una manera más natural de utilizar la tecnología. Al fin y al cabo, estamos escribiendo como lo haríamos sobre un papel con un bolígrafo o un lápiz, solo que esta vez lo hacemos sobre una pantalla. Creo que Math Notes reúne funciones de varias herramientas, pero lo interesante es que puede ofrecer más posibilidades que cada una de ellas por separado.
 
 #### ¿Cómo lo utilizaría en un proyecto audiovisual?
 
@@ -114,9 +114,9 @@ Para probar la herramienta, planteé un presupuesto audiovisual ficticio con cua
 
 #### Otras herramientas y una limitación de la prueba
 
-Math Notes no es la primera herramienta que permite representar gráficamente una operación y modificar su resultado. GeoGebra, por ejemplo, ya permite relacionar las ecuaciones con sus gráficas y actualizar una representación cuando cambia la otra ([GeoGebra, s. f.](https://geogebra.github.io/docs/manual/es/Vistas/)). La diferencia de enfoque está en llevar estas posibilidades a una aplicación de notas que podemos utilizar en situaciones cotidianas. Esta comparación se basa en la documentación de GeoGebra, no en una prueba propia.
+Math Notes no es la primera herramienta que relaciona ecuaciones y gráficas. GeoGebra, por ejemplo, ya permite relacionar las ecuaciones con sus gráficas y actualizar una representación cuando cambia la otra ([GeoGebra, s. f.](https://geogebra.github.io/docs/manual/es/Vistas/)). La diferencia de enfoque está en llevar estas posibilidades a una aplicación de notas que podemos utilizar en situaciones cotidianas. Esta comparación se basa en la documentación de GeoGebra, no en una prueba propia.
 
-También probé a crear una gráfica. Al cambiar directamente la ecuación de 30x + 80 a 45x + 80, la inclinación de la recta cambió. Sin embargo, cuando hice la prueba utilizando variables, ocurrió algo que no esperaba: el presupuesto se actualizó a 350 euros, pero la gráfica parecía seguir mostrando los valores anteriores. No llegué a saber por qué ocurrió. Por tanto, pude comprobar que los cálculos se actualizaban correctamente, aunque no pude comprobarlo en la última gráfica.
+También probé a crear una gráfica. Al cambiar directamente la ecuación de 30x + 80 a 45x + 80, la inclinación de la recta cambió. Sin embargo, en la prueba con variables, el presupuesto se actualizó a 350 euros, pero la gráfica parecía seguir mostrando los valores anteriores. No pude determinar por qué ocurrió. Por tanto, comprobé que los cálculos se actualizaban correctamente, aunque no pude confirmar que lo mismo sucediera con la última gráfica.
 
 | Prueba gráfica | Evidencia |
 | :--- | :--- |
