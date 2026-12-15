@@ -1,9 +1,15 @@
 # Licencia y atribución
 
-**Propuesta pendiente de confirmación del autor. No es una concesión efectiva de licencia todavía.**
+**© 2026 Álvaro Pérez Cacho.**
 
-Una vez aprobada, los textos y recursos originales sobre los que Álvaro Pérez Cacho tenga derechos se distribuirán bajo la licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). [Texto jurídico](https://creativecommons.org/licenses/by-sa/4.0/legalcode.es).
+Los textos y recursos originales de este trabajo sobre los que el autor tiene derechos se publican bajo la licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El autor confirmó esta elección el 15 de diciembre de 2026.
 
-La licencia permite compartir y adaptar los contenidos con atribución y, en caso de redistribución de adaptaciones, bajo la misma licencia o una compatible según sus términos. No concede derechos sobre las marcas, interfaces de software, material sintético de terceros u otros contenidos que no pertenezcan al autor. Las capturas son documentación del experimento, no una licencia de las interfaces capturadas.
+La licencia permite compartir y adaptar los contenidos, incluso con fines comerciales, siempre que se reconozca la autoría, se enlace la licencia, se indiquen los cambios y las adaptaciones se distribuyan bajo la misma licencia o una compatible según sus términos.
 
-Antes de la publicación, el autor debe confirmar la licencia y verificar las condiciones de reutilización del vídeo sintético que aparece en las capturas. No se distribuye el EPUB de Manovich.
+## Alcance
+
+La licencia no se extiende a las interfaces y marcas de Adobe, Apple o GeoGebra, las citas de obras ajenas ni al material sintético de terceros sobre el que el autor no disponga de los derechos correspondientes. Las capturas documentan la experimentación académica; no conceden derechos sobre las interfaces reproducidas. El vídeo sintético auxiliar fue generado con Veo 3.1 mediante Gemini (Google). Su uso se explica en [USO_IA.md](USO_IA.md). No se distribuye el EPUB de Manovich.
+
+**Atribución sugerida:** Pérez Cacho, Álvaro (2026). *Manovich Reloaded: cuando escribir deja de ser solamente escribir*. PEC 3, Cultura Digital, UOC. [Repositorio](https://github.com/caachhoo/PEC3_Manovich_Reloaded). CC BY-SA 4.0 (contenidos originales).
+
+[Consultar el código legal de la licencia](https://creativecommons.org/licenses/by-sa/4.0/legalcode.es) · [Volver al ensayo](README.md)
