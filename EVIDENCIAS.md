@@ -4,7 +4,9 @@ Capturas aportadas por Álvaro Pérez Cacho (14/12/2026). El vídeo de Premiere 
 
 [Volver al ensayo](README.md)
 
-> Carga de las 13 capturas pendiente. Los enlaces de imagen están preparados para la carpeta assets.
+**13 capturas originales de las pruebas:** 6 de Premiere Pro y 7 de Math Notes. Todas están incorporadas a la carpeta `assets`.
+
+[Premiere Pro](#premiere-pro) · [Apple Math Notes](#apple-math-notes) · [Precisiones metodológicas](#precisiones-metodológicas)
 
 ## Premiere Pro
 
