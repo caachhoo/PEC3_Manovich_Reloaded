@@ -4,11 +4,22 @@ Capturas aportadas por Álvaro Pérez Cacho (14/12/2026). El vídeo de Premiere 
 
 [Volver al ensayo](README.md)
 
-**13 capturas originales de las pruebas:** 6 de Premiere Pro y 7 de Math Notes. Todas están incorporadas a la carpeta `assets`.
+**13 capturas de las pruebas:** 6 de Premiere Pro y 7 de Math Notes. Todas están incorporadas a la carpeta `assets`.
 
 [Premiere Pro](#premiere-pro) · [Apple Math Notes](#apple-math-notes) · [Precisiones metodológicas](#precisiones-metodológicas)
 
 ## Premiere Pro
+
+**Objetivo de la prueba:** distinguir la localización de texto por sus referencias temporales de la edición dinámica de la secuencia.
+
+| Acción | Resultado observado |
+| :--- | :--- |
+| Seleccionar una frase en la transcripción inicial | Se marca un rango temporal; no se documenta un corte en ese estado (P03). |
+| Activar la edición basada en texto y eliminar una frase | La secuencia queda en 176 de los 240 fotogramas originales (P04–P05). |
+| Eliminar posteriormente un clip directamente desde la línea de tiempo | La transcripción cambia y quedan 66 fotogramas (P06). |
+
+**Medición:** 240 ÷ 24 = 10 s; 176 ÷ 24 ≈ 7,33 s; 66 ÷ 24 = 2,75 s. Las duraciones no miden el tiempo de trabajo ni prueban una ganancia de productividad; son la duración de la secuencia editada.
+
 
 ### P01 — Subtítulos por palabra y vídeo original.
 ![Subtítulos por palabra y vídeo original.](assets/premiere/01_subtitulos.webp)
@@ -31,6 +42,22 @@ Capturas aportadas por Álvaro Pérez Cacho (14/12/2026). El vídeo de Premiere 
 *P01–P06: capturas propias de Premiere; el personaje visible procede de un vídeo auxiliar generado con Gemini / Veo 3.1 (Google, 2025).*
 
 ## Apple Math Notes
+
+**Objetivo de la prueba:** observar cómo las expresiones escritas y las variables modifican resultados relacionados y comprobar la representación gráfica.
+
+| Variable | Prueba inicial | Modificación de horas | Modificación de tarifa |
+| :--- | ---: | ---: | ---: |
+| Horas | 4 | 6 | 6 |
+| Tarifa (€/h) | 30 | 30 | 45 |
+| Material (€) | 50 | 50 | 50 |
+| Transporte (€) | 30 | 30 | 30 |
+| Mano de obra (€) | 120 | 180 | 270 |
+| Total (€) | 200 | 260 | 350 |
+
+Modelo de cálculo: **total = horas × tarifa + material + transporte**.
+
+Al modificar directamente la ecuación de 30x + 80 a 45x + 80 se observó un cambio de pendiente. Después, al cambiar la variable tarifa, se esperaba que la recta vinculada pasara por (6, 350), pero en M06 parece conservarse el valor aproximado (6, 260). El presupuesto sí cambió. La [documentación oficial de Apple](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios) indica que las expresiones y gráficas que usan una variable deben actualizarse cuando cambia su valor. La prueba no permite aislar la causa del comportamiento observado.
+
 
 ### M01 — 4 horas; mano de obra 120; total 200.
 ![4 horas; mano de obra 120; total 200.](assets/math-notes/01_presupuesto_inicial.webp)
