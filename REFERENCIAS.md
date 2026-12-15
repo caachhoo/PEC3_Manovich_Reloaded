@@ -28,18 +28,18 @@ Apartados: «Comparación entre apariencia y función» y «La ampliabilidad per
 
 **G1.** GeoGebra. (s. f.). *Vistas*. [Manual en castellano](https://geogebra.github.io/docs/manual/es/Vistas/).
 
-## Correspondencia entre fuentes y pruebas
+## ¿Qué aporta cada fuente al análisis?
 
-| Lectura | Relación que permite comprobar |
+| Fuente | Qué nos ayuda a entender |
 | :--- | :--- |
-| Manovich (2013), «Comparación entre hibridez y multimedia» | Criterio para distinguir coexistencia e intercambio de propiedades entre medios. |
-| Manovich (2013), «Estrategias de hibridación» | Un medio puede convertirse en interfaz de otro; distinción entre cambios en la representación y en la interacción. |
-| Manovich (2013), «Una remezclabilidad profunda» | La combinación afecta a técnicas, métodos de trabajo y formas de representación, no solo a contenidos. |
-| Manovich (2013), «La ampliabilidad permanente» | El software puede añadir nuevas operaciones a medios previamente simulados. |
-| Philpott (2021, 2023) | Evolución histórica: transcripción y subtítulos frente a operaciones de edición mediante la transcripción. |
-| Adobe (2026) | Correspondencia temporal entre palabras y clips; sincronización dinámica. |
-| Apple (2024; s. f.-a; s. f.-b) | Presentación de Math Notes, declaración de variables, resultados y gráficas vinculadas. |
-| GeoGebra (s. f.) | Precedente de representaciones matemáticas vinculadas; contraste documental. |
+| Manovich (2013), «Comparación entre hibridez y multimedia» | La diferencia entre reunir varios medios y conseguir que trabajen de forma conectada. |
+| Manovich (2013), «Estrategias de hibridación» | Cómo un medio puede servir para acceder a otro y trabajar con él. |
+| Manovich (2013), «Una remezclabilidad profunda» | Por qué la combinación de medios puede cambiar nuestra forma de trabajar, no solo los contenidos. |
+| Manovich (2013), «La ampliabilidad permanente» | Cómo el software añade nuevas posibilidades a medios que ya conocemos. |
+| Philpott (2021, 2023) | Cómo Premiere pasó de generar transcripciones a utilizarlas para editar vídeo. |
+| Adobe (2026) | Cómo se vinculan las palabras con los fragmentos del vídeo. |
+| Apple (2024; s. f.-a; s. f.-b) | Cuándo se presentó Math Notes y cómo funcionan sus variables, operaciones y gráficas. |
+| GeoGebra (s. f.) | Un ejemplo anterior de herramientas que relacionan ecuaciones y gráficas. |
 
 
 ## Referencia de estructura
