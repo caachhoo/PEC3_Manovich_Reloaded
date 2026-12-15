@@ -5,9 +5,9 @@
 **Álvaro Pérez Cacho** · Cultura Digital · PEC 3 · Universitat Oberta de Catalunya (UOC)  
 Diciembre de 2026
 
-> **Borrador editorial de trabajo — no publicar todavía.** Las aportaciones personales revisadas están integradas. Los bloques de argumentación que faltan deben ser desarrollados por el estudiante; los datos, pies de figura y referencias están preparados. Carga de capturas pendiente.
+> **Borrador editorial de trabajo — no publicar todavía.** Las aportaciones personales revisadas están integradas. Los bloques de argumentación que faltan deben ser desarrollados por el estudiante; los datos, pies de figura y referencias están preparados. Las 13 capturas ya están incorporadas al repositorio.
 
-[01 · Premiere Pro](#01--montar-imágenes-editando-palabras) · [02 · Math Notes](#02--un-cuaderno-que-calcula) · [Evidencias](EVIDENCIAS.md) · [Referencias](REFERENCIAS.md) · [Uso de IA](USO_IA.md)
+[01 · Premiere Pro](#01--montar-imágenes-editando-palabras) · [02 · Math Notes](#02--un-cuaderno-que-calcula) · [Evidencias](EVIDENCIAS.md) · [Referencias](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
 
 | **01 / EDICIÓN AUDIOVISUAL** | **02 / ESCRITURA Y CÁLCULO** |
 | :--- | :--- |
