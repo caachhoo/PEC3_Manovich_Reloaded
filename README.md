@@ -1,6 +1,6 @@
 # MANOVICH RELOADED
 
-![Portada de Manovich Reloaded: Premiere Pro, texto y vídeo; Math Notes, escritura y cálculo.](assets/portada.webp)
+![Portada de Manovich Reloaded: Premiere Pro, texto y vídeo; Math Notes, escritura y cálculo.](assets/Manovich%20Reloaded_%20Hibridacio%CC%81n%20Digital.png)
 
 *Portada ilustrativa generada con ChatGPT (OpenAI, 2026). No reproduce capturas de las pruebas.*
 
