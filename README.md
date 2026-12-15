@@ -34,7 +34,7 @@ Para entender los dos casos es importante distinguir entre multimedia e hibridac
 
 Cuando he trabajado en producción audiovisual y hemos necesitado localizar una frase concreta de una entrevista, normalmente la anotábamos en la hoja de script (donde registrábamos información sobre la grabación). Si no, teníamos que buscarla manualmente durante el montaje, recordando más o menos en qué momento del vídeo se decía.
 
-En 2021, Adobe incorporó Speech to Text a Premiere Pro, una función que convierte lo que se dice en un vídeo en texto y facilita la creación de subtítulos ([Philpott, 2021](https://blog.adobe.com/en/publish/2021/07/20/speech-to-text-available-now-in-premiere-pro)). Dos años después, en abril de 2023, presentó Text-Based Editing, que permite utilizar esa transcripción para editar el propio vídeo ([Philpott, 2023](https://blog.adobe.com/en/publish/2023/04/13/nab-2023-introducing-text-based-editing-premiere-pro-properties-panel-after-effects-more)). Aunque Premiere ya existía cuando Manovich publicó su libro, lo que se analiza aquí es esta nueva forma de edición.
+En 2021, Adobe incorporó Speech to Text a Premiere Pro, una función que convierte lo que se dice en un vídeo en texto y facilita la creación de subtítulos ([Philpott, 2021](https://blog.adobe.com/en/publish/2021/07/20/speech-to-text-available-now-in-premiere-pro)). Dos años después, en abril de 2023, presentó Text-Based Editing, que permite utilizar esa transcripción para editar el propio vídeo ([Philpott, 2023](https://blog.adobe.com/en/publish/2023/04/13/nab-2023-introducing-text-based-editing-premiere-pro-properties-panel-after-effects-more)). Aunque Premiere ya existía cuando Manovich publicó su libro, en este caso me centro en esta nueva forma de edición.
 
 #### ¿Qué cambia en la función del texto?
 
@@ -58,7 +58,7 @@ Para comprobar cómo funciona, utilicé un vídeo de diez segundos generado con 
 
 ![Tras eliminar un clip, la línea de tiempo contiene un segmento y la transcripción conserva la primera frase](assets/premiere/06_corte_timeline.webp)
 
-*Figura 2. Del vídeo al texto: al eliminar un clip de la línea de tiempo, también se modifica la transcripción. Duración: 00:00:02:18. Captura propia P06, 14/12/2026. El vídeo utilizado en ambas figuras se generó con Gemini / Veo 3.1 (Google, 2025), con autorización del profesor para su uso en la prueba, según confirma el estudiante.*
+*Figura 2. Del vídeo al texto: al eliminar un clip de la línea de tiempo, también se modifica la transcripción. Duración: 00:00:02:18. Captura propia P06, 14/12/2026. Para realizar esta prueba utilicé un vídeo que generé con Gemini / Veo 3.1 (Google, 2025), con la autorización del profesor.*
 
 [Consultar el registro experimental completo y las seis capturas](EVIDENCIAS.md#premiere-pro).
 
@@ -86,7 +86,7 @@ Apple presentó Math Notes el 10 de junio de 2024 junto con iPadOS 18. Esta herr
 
 #### Escribir como en un papel, pero con nuevas posibilidades
 
-En «La ampliabilidad permanente», Manovich (2013) explica que el software permite incorporar nuevas posibilidades a los medios sin tener que modificar el dispositivo físico. También diferencia la apariencia de un medio de las funciones que puede llegar a tener en «Comparación entre apariencia y función». Estas ideas ayudan a entender por qué una nota puede parecerse a un cuaderno convencional y, al mismo tiempo, funcionar como una calculadora. La idea de analizarla como una superherramienta parte de la orientación del profesor.
+En «La ampliabilidad permanente», Manovich (2013) explica que el software permite incorporar nuevas posibilidades a los medios sin tener que modificar el dispositivo físico. También diferencia la apariencia de un medio de las funciones que puede llegar a tener en «Comparación entre apariencia y función». Estas ideas ayudan a entender por qué una nota puede parecerse a un cuaderno convencional y, al mismo tiempo, funcionar como una calculadora. He tenido en cuenta la orientación del profesor para analizar Math Notes como una superherramienta.
 
 Una de las cosas que más me ha gustado es poder escribir las operaciones con el dedo. Me parece una manera más natural de utilizar la tecnología porque, al fin y al cabo, estamos escribiendo como lo haríamos sobre un papel con un bolígrafo o un lápiz, solo que esta vez lo hacemos sobre una pantalla. Creo que Math Notes reúne funciones de varias herramientas, pero lo interesante es que puede ofrecer más posibilidades que cada una de ellas por separado.
 
@@ -147,7 +147,7 @@ Creo que el software tiende a reunir cada vez más funciones en una misma herram
 | ¿Qué nos permite hacer? | Editar el vídeo desde el texto | Actualizar cálculos dentro de una nota |
 | ¿Qué debemos revisar? | Posibles errores de transcripción y el montaje final | Los cálculos y su gráfica |
 
-*Comparación de lo observado en las pruebas; no se ha medido el rendimiento de las aplicaciones.*
+*Comparación de lo que he observado en mis pruebas, sin medir el rendimiento de las aplicaciones.*
 
 ---
 
