@@ -1,6 +1,6 @@
 # Evidencias del experimento
 
-Capturas aportadas por Álvaro Pérez Cacho (14/12/2026). El vídeo de Premiere es material sintético auxiliar; no es una grabación real. Las interfaces pertenecen a sus titulares.
+Capturas aportadas por Álvaro Pérez Cacho (14/12/2026). El vídeo de Premiere es material sintético auxiliar generado con Veo 3.1 mediante Gemini (Google, 2025); no es una grabación real. El autor confirmó la autorización docente de este uso el 15/12/2026. [Declaración de IA](USO_IA.md). Las interfaces pertenecen a sus titulares.
 
 [Volver al ensayo](README.md)
 
