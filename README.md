@@ -84,7 +84,7 @@ Aun así, considero imprescindible ver y escuchar el vídeo antes de exportarlo 
 
 **Math Notes (Notas matemáticas) · Apple · 2024**
 
-Para realizar cálculos sencillos no creo que Math Notes cambie demasiado nuestra forma de trabajar. La calculadora que utilizamos habitualmente es más que suficiente para resolverlos. Lo que sí me parece interesante es disponer de un documento en el que los resultados se actualicen automáticamente, especialmente cuando trabajamos con cálculos más complejos, como los de un presupuesto.
+Para cálculos sencillos, la calculadora habitual me parece suficiente. Lo que sí me parece interesante de Math Notes es disponer de un documento cuyos resultados se actualicen automáticamente, sobre todo al trabajar con presupuestos más complejos.
 
 Apple presentó Math Notes el 10 de junio de 2024 junto con iPadOS 18. Esta herramienta permite escribir operaciones con el teclado o a mano, utilizar variables (valores que podemos cambiar) y crear gráficas dentro de una misma nota ([Apple, 2024](https://www.apple.com/es/newsroom/2024/06/ipados-18-introduces-powerful-intelligence-features-and-apps-for-apple-pencil/)). Según su documentación, cuando cambiamos el valor de una variable también se actualizan las operaciones y las gráficas que dependen de ella ([Apple, s. f.-a](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios)).
 
@@ -96,7 +96,7 @@ Poder escribir las operaciones con el dedo me ha parecido una manera más natura
 
 #### ¿Cómo lo utilizaría en un proyecto audiovisual?
 
-Para probar la herramienta, planteé un presupuesto audiovisual ficticio con cuatro datos: las horas de trabajo, el precio por hora, el material y el transporte. Primero cambié las horas de cuatro a seis y el total pasó de 200 a 260 euros. Después aumenté el precio por hora de 30 a 45 euros y el presupuesto se actualizó a 350 euros. No tuve que volver a introducir todas las operaciones. También probé a escribir cálculos a mano: en una de las capturas se puede ver cómo el iPhone resuelve la multiplicación 450 × 2 y muestra el resultado, 900.
+Para probar la herramienta, planteé un presupuesto audiovisual ficticio con cuatro datos: las horas de trabajo, el precio por hora, el material y el transporte. Primero cambié las horas de cuatro a seis y el total pasó de 200 a 260 euros. Después aumenté el precio por hora de 30 a 45 euros y el presupuesto se actualizó a 350 euros. No tuve que volver a introducir todas las operaciones. También probé a escribir operaciones a mano: el iPhone resolvió la multiplicación 450 × 2 y mostró 900.
 
 | Variable o resultado | Inicial | Cambio de horas | Cambio de tarifa |
 | :--- | ---: | ---: | ---: |
@@ -118,7 +118,7 @@ Para probar la herramienta, planteé un presupuesto audiovisual ficticio con cua
 
 #### Otras herramientas y una limitación de la prueba
 
-Math Notes no es la primera herramienta que relaciona ecuaciones y gráficas. GeoGebra, por ejemplo, ya permite relacionar las ecuaciones con sus gráficas y actualizar una representación cuando cambia la otra ([GeoGebra, s. f.](https://geogebra.github.io/docs/manual/es/Vistas/)). La diferencia de enfoque está en llevar estas posibilidades a una aplicación de notas que podemos utilizar en situaciones cotidianas. Esta comparación se basa en la documentación de GeoGebra, no en una prueba propia.
+Math Notes no es la primera herramienta que relaciona ecuaciones y gráficas. GeoGebra ya permite actualizar una representación cuando cambia la otra ([GeoGebra, s. f.](https://geogebra.github.io/docs/manual/es/Vistas/)). La diferencia de enfoque está en llevar estas posibilidades a una aplicación de notas que podemos utilizar en situaciones cotidianas. Esta comparación se basa en la documentación de GeoGebra, no en una prueba propia.
 
 También probé a crear una gráfica. Al cambiar directamente la ecuación de 30x + 80 a 45x + 80, la inclinación de la recta cambió. Sin embargo, en la prueba con variables, el presupuesto se actualizó a 350 euros, pero la gráfica parecía seguir mostrando los valores anteriores. No pude determinar por qué ocurrió. Por tanto, comprobé que los cálculos se actualizaban correctamente, aunque no pude confirmar que lo mismo sucediera con la última gráfica.
 
@@ -132,7 +132,7 @@ También probé a crear una gráfica. Al cambiar directamente la ecuación de 30
 
 *Figura 5. El presupuesto muestra 350 €, pero para seis horas la gráfica parece indicar unos 260 €. Captura propia M06, 14/12/2026; recortes para preservar la privacidad. Véase el [manual de Apple sobre gráficas](https://support.apple.com/es-es/guide/iphone/iph09ad8b507/ios).*
 
-Sí que utilizaría Math Notes para elaborar un presupuesto profesional, sobre todo si es complejo o tengo que modificarlo varias veces, pero siempre revisaría los resultados. En este sentido, pienso lo mismo que con Premiere: por muchas facilidades que nos ofrezca una herramienta, creo que sigue siendo importante comprobar el resultado final.
+Utilizaría Math Notes para elaborar un presupuesto profesional, especialmente si tengo que modificarlo varias veces. Al igual que en Premiere, considero imprescindible revisar el resultado final.
 
 [Consultar el registro experimental completo y las siete capturas](EVIDENCIAS.md#apple-math-notes).
 
