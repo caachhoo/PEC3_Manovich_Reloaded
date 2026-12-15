@@ -14,7 +14,7 @@ Diciembre de 2026
 | ![Interfaz de Premiere con texto y línea de tiempo](assets/premiere/05_corte_textual.webp) | ![Presupuesto escrito con resultados automáticos](assets/math-notes/02_presupuesto_modificado.webp) |
 | Premiere Pro — Text-Based Editing (2023) | Apple — Math Notes (2024) |
 
-*Imágenes de las pruebas propias del 14/12/2026. La imagen del interlocutor en Premiere procede de un vídeo sintético generado con Gemini / Veo 3.1 (Google, 2025); las capturas registran el funcionamiento real del software.*
+*Imágenes de las pruebas propias del 14/12/2026. La imagen del interlocutor en Premiere procede de un vídeo sintético generado con Gemini / Veo 3.1 (Google, 2025), cuyo uso experimental ha sido autorizado por el profesor según confirma el autor; las capturas registran el funcionamiento real del software.*
 
 ## Introducción
 
@@ -50,7 +50,7 @@ Sin embargo, considero imprescindible revisar siempre la imagen y el sonido ante
 
 ### De la calculadora a la superherramienta
 
-**[Pendiente de autor: presentar Math Notes en 2024 (B1) y relacionar el cuaderno escrito con la ampliación de funciones descrita por Manovich (2013), «Comparación entre apariencia y función» y «La ampliabilidad permanente». “Superherramienta” es el enfoque indicado por el profesor, no una cita literal localizada en esta edición.]**
+**[Pendiente de autor: presentar Math Notes (Apple, 2024; B1) y relacionar el cuaderno escrito con la ampliación de funciones descrita por Manovich (2013), «Comparación entre apariencia y función» y «La ampliabilidad permanente». “Superherramienta” es el enfoque indicado por el profesor, no una cita literal localizada en esta edición.]**
 
 ### Cuando las variables cambian el documento
 
@@ -83,7 +83,7 @@ Sin embargo, considero imprescindible revisar siempre la imagen y el sonido ante
 
 ### Una comparación necesaria: GeoGebra
 
-**[Pendiente de autor: comparar el propósito y las vistas dinámicas de GeoGebra (G1) con la nota de uso cotidiano. No afirmar que Apple inventó el cálculo dinámico ni que supera a GeoGebra. No hemos experimentado con GeoGebra.]**
+**[Pendiente de autor: comparar el propósito y las vistas dinámicas de GeoGebra (s. f.; G1) con la nota de uso cotidiano. No afirmar que Apple inventó el cálculo dinámico ni que supera a GeoGebra. No hemos experimentado con GeoGebra.]**
 
 **[Pendiente de autor: interpretar la limitación observada. Aunque la guía de Apple (B3) describe la actualización de gráficas ligadas a variables, el presupuesto cambió a 350 y la recta parecía conservar la pendiente previa. La causa no se ha aislado.]**
 
@@ -107,8 +107,8 @@ Para presupuestos pequeños no considero que Math Notes aporte una ventaja espec
 
 ## Uso de IA
 
-[Declaración de uso y referencias de IA](USO_IA.md). Pendiente de confirmación por el autor y de la admisibilidad del vídeo sintético por el profesor.
+[Declaración de uso y referencias de IA](USO_IA.md). Herramienta y autorización docente confirmadas por el autor el 15/12/2026.
 
 ## Licencia
 
-[Propuesta de licencia Creative Commons CC BY-SA 4.0](LICENCIA.md), pendiente de confirmación por el autor. No abarca los materiales de terceros.
+[Licencia Creative Commons CC BY-SA 4.0](LICENCIA.md), confirmada por el autor. No abarca los materiales de terceros.
