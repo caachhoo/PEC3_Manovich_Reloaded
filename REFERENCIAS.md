@@ -6,7 +6,7 @@
 
 **M1.** Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC. Primera edición digital, diciembre de 2013. ISBN 978-84-9064-022-7. EPUB aportado por el estudiante. [Ficha del autor](https://manovich.net/index.php/projects/software-takes-command).
 
-Apartados: «Comparación entre apariencia y función» y «La ampliabilidad permanente»; «Comparación entre hibridez y multimedia»; «Estrategias de hibridación»; «Algoritmos y estructuras de datos»; «Una remezclabilidad profunda». En la edición EPUB no se ha comprobado una paginación estable. Para citas directas identificar el apartado y, si el estilo requerido lo exige, el párrafo comprobado.
+Apartados: «Comparación entre apariencia y función» y «La ampliabilidad permanente»; «Comparación entre hibridez y multimedia»; «Estrategias de hibridación»; «Algoritmos y estructuras de datos»; «Una remezclabilidad profunda». En la edición EPUB no se ha comprobado una paginación estable. Las citas remiten a los apartados de esta edición digital.
 
 ## Adobe Premiere Pro
 
@@ -52,4 +52,4 @@ Gea, F. M. (s. f.). *PEC3: Visionando el futuro con las gafas de Manovich* [Mode
 
 ---
 
-Fuentes oficiales de Adobe, Apple y GeoGebra comprobadas el 15/12/2026; edición EPUB de Manovich consultada para verificar los apartados. Las guías actuales pueden describir características posteriores al lanzamiento; no atribuirlas sin comprobación a las versiones originales de 2023 o 2024. Las claves de referencia facilitan la elaboración del borrador; las citas del ensayo se integrarán en formato autor-año.
+Fuentes oficiales de Adobe, Apple y GeoGebra comprobadas el 15/12/2026; edición EPUB de Manovich consultada para verificar los apartados. Las guías actuales pueden describir características posteriores al lanzamiento de las funcionalidades analizadas.
