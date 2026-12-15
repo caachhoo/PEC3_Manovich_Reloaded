@@ -5,9 +5,27 @@
 **Álvaro Pérez Cacho** · Cultura Digital · PEC 3  
 Grado en Multimedia · Universitat Oberta de Catalunya (UOC) · Diciembre de 2026
 
-[01. Premiere Pro](#caso-1-premiere-pro) · [02. Math Notes](#caso-2-math-notes) · [Reflexión comparativa](#reflexión-comparativa) · [Evidencias](EVIDENCIAS.md) · [Bibliografía](REFERENCIAS.md) · [Uso de IA](USO_IA.md)
+[Planteamiento](#planteamiento) · [01. Premiere Pro](#caso-1-premiere-pro) · [02. Math Notes](#caso-2-math-notes) · [Reflexión comparativa](#reflexión-comparativa) · [Evidencias](EVIDENCIAS.md) · [Bibliografía](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
 
 > **Revisión editorial privada.** Texto personal revisado a partir de las aportaciones dictadas por el estudiante. Los recuadros de documentación son apoyo a la redacción: quedan dos pasajes de aplicación teórica por cerrar antes de publicar.
+
+---
+
+## Planteamiento
+
+| 01 · Edición audiovisual | 02 · Escritura y cálculo |
+| :--- | :--- |
+| [![Montaje de Premiere con transcripción sincronizada](assets/premiere/05_corte_textual.webp)](#caso-1-premiere-pro) | [![Nota con variables y presupuesto recalculado](assets/math-notes/02_presupuesto_modificado.webp)](#caso-2-math-notes) |
+| **El texto permite modificar el vídeo.** | **La escritura permite calcular.** |
+| Premiere Pro · Text-Based Editing · 2023 | Apple · Math Notes · 2024 |
+
+*Capturas propias de las pruebas, 14/12/2026. El personaje del vídeo procede del material auxiliar generado con Gemini / Veo 3.1 (Google, 2025).*
+
+**Pregunta de análisis:** ¿qué nuevas posibilidades aparecen cuando técnicas procedentes de medios distintos se interconectan dentro del software?
+
+*Apoyo documental para el planteamiento:* Manovich (2013), en «Comparación entre hibridez y multimedia», diferencia la coexistencia de medios que conservan sus propios lenguajes y herramientas de los híbridos en los que esos lenguajes intercambian propiedades. En «Estrategias de hibridación» distingue también los híbridos que transforman las representaciones de aquellos que transforman las interfaces y las operaciones para trabajar con ellas.
+
+**[Nota de revisión: el autor puede enlazar aquí su investigación del Atari ST en PEC1 y su práctica de montaje en PEC2, si considera que esta continuidad expresa su propia experiencia.]**
 
 ---
 
@@ -25,17 +43,19 @@ Considero que la diferencia entre generar subtítulos y poder editar el vídeo m
 
 #### Del texto como representación al texto como interfaz
 
-*Lectura de apoyo:* Manovich (2013), «Comparación entre hibridez y multimedia» y «Estrategias de hibridación». En este último apartado distingue la combinación de distintos medios del empleo de un tipo de medio como interfaz de otro. La documentación de Adobe ([2026b](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html)) describe la sincronización de la transcripción y los clips mediante referencias temporales.
+*Lectura de apoyo:* Manovich (2013), «Comparación entre hibridez y multimedia» y «Estrategias de hibridación». En este último apartado distingue la combinación de distintos medios del empleo de un tipo de medio como interfaz de otro. El manual ([Adobe, 2026](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html)) describe la sincronización de la transcripción y los clips mediante referencias temporales.
 
 **[Pasaje de autor pendiente: explicar con el propio criterio por qué las operaciones de cortar y seleccionar texto permiten intervenir sobre otro medio y cómo la prueba de ambas direcciones apoya la interpretación desde Manovich. Relacionar también con «Una remezclabilidad profunda».]**
 
-#### La prueba: dos formas de modificar un montaje
+#### La prueba: texto y montaje conectados
 
 | Operación | Duración | Evidencia |
 | :--- | ---: | :--- |
 | Secuencia original | 10,00 s | [P02](assets/premiere/02_transcripcion_estatica.webp) |
 | Corte mediante la transcripción | 7,33 s | [P05](assets/premiere/05_corte_textual.webp) |
 | Corte posterior en la línea de tiempo | 2,75 s | [P06](assets/premiere/06_corte_timeline.webp) |
+
+**Secuencia de observación:** transcripción inicial → selección temporal → activación del modo de edición → corte desde el texto → corte desde la línea de tiempo. El primer corte redujo la duración en 64 fotogramas (2,67 s a 24 fps). El rango marcado en la selección inicial no equivale necesariamente al intervalo eliminado después.
 
 ![Dos segmentos de vídeo y audio y transcripción reducida a dos frases](assets/premiere/05_corte_textual.webp)
 
@@ -99,6 +119,13 @@ Considero que estamos ante una nueva herramienta que reúne funciones de otras y
 
 #### Un contraste y un límite
 
+| Estado de la prueba gráfica | Resultado |
+| :--- | :--- |
+| [M03 · y = 30x + 80](assets/math-notes/03_grafica_mac.webp) | Recta correspondiente al presupuesto inicial. |
+| [M04 · y = 45x + 80](assets/math-notes/04_grafica_iphone.webp) | Cambio de pendiente al editar directamente la ecuación. |
+| [M05–M06 · Ecuación con variables](EVIDENCIAS.md#apple-math-notes) | Recálculo numérico correcto; actualización gráfica no demostrada en la última prueba. |
+
+
 *Referencia comparativa:* GeoGebra dispone de vistas algebraicas y gráficas que pueden actualizarse entre sí ([GeoGebra, s. f.](https://geogebra.github.io/docs/manual/es/Vistas/)). La comparación es documental; no se ha experimentado con GeoGebra.
 
 ![Nota con total numérico de 350 euros y gráfica aparentemente correspondiente a la tarifa anterior](assets/math-notes/06_desajuste.webp)
@@ -125,6 +152,8 @@ Creo que la evolución del software tiende a integrar cada vez más funciones en
 *Síntesis documental de las pruebas, no una comparación de rendimiento.*
 
 ---
+
+[Volver al planteamiento](#planteamiento)
 
 ## Referencias y créditos
 
