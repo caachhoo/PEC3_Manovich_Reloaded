@@ -1,6 +1,6 @@
 # Evidencias del experimento
 
-Estas son las capturas de las pruebas realizadas el 14/12/2026 por Álvaro Pérez Cacho. Para probar Premiere se utilizó un vídeo generado con Gemini (Veo 3.1; Google, 2025), con autorización del profesor, según confirma el estudiante. ChatGPT ayudó a preparar el diálogo y el prompt. [Uso de IA](USO_IA.md). Las interfaces pertenecen a sus respectivos titulares.
+Aquí recojo las capturas de las pruebas que realicé el 14/12/2026. Para probar Premiere utilicé un vídeo generado con Gemini (Veo 3.1; Google, 2025), con la autorización del profesor. También utilicé ChatGPT como apoyo para preparar el diálogo y el prompt del vídeo. [Uso de IA](USO_IA.md). Las interfaces pertenecen a sus respectivos titulares.
 
 [Volver al ensayo](README.md)
 
@@ -14,7 +14,7 @@ Estas son las capturas de las pruebas realizadas el 14/12/2026 por Álvaro Pére
 
 | Acción | Resultado observado |
 | :--- | :--- |
-| Seleccionar una frase en la transcripción inicial | Premiere marca la parte del vídeo donde aparece la frase. En esta fase no se realiza un corte (P03). |
+| Seleccionar una frase en la transcripción inicial | Premiere marca la parte del vídeo donde aparece la frase. En esta fase no realicé ningún corte (P03). |
 | Activar la edición basada en texto y eliminar una frase | La secuencia queda en 176 de los 240 fotogramas originales (P04–P05). |
 | Eliminar posteriormente un clip directamente desde la línea de tiempo | La transcripción cambia y quedan 66 fotogramas (P06). |
 
@@ -56,7 +56,7 @@ Estas son las capturas de las pruebas realizadas el 14/12/2026 por Álvaro Pére
 
 Modelo de cálculo: **total = horas × tarifa + material + transporte**.
 
-Al cambiar directamente la ecuación de 30x + 80 a 45x + 80, la recta cambió de inclinación. Después, al modificar la variable tarifa, la gráfica debería haber mostrado 350 € para seis horas. Sin embargo, en la captura M06 parece seguir marcando aproximadamente 260 €. El total escrito del presupuesto sí cambió. La [documentación oficial de Apple](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios) indica que las operaciones y gráficas vinculadas a una variable se actualizan cuando cambia su valor. No se ha podido determinar la causa de esta diferencia.
+Cuando cambié directamente la ecuación de 30x + 80 a 45x + 80, la recta cambió de inclinación. Después, al modificar la tarifa, esperaba que la gráfica mostrase 350 € para seis horas. Sin embargo, en la captura M06 parece seguir marcando aproximadamente 260 €. El total escrito del presupuesto sí cambió. La [documentación oficial de Apple](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios) indica que las operaciones y gráficas vinculadas a una variable se actualizan cuando cambia su valor. No pude determinar la causa de esta diferencia.
 
 
 ### M01 — 4 horas; mano de obra 120; total 200.
@@ -80,12 +80,12 @@ Al cambiar directamente la ecuación de 30x + 80 a 45x + 80, la recta cambió de
 ### M07 — Dos operaciones manuscritas; 900 visible, primer resultado fuera de cuadro.
 ![Dos operaciones manuscritas; 900 visible, primer resultado fuera de cuadro.](assets/math-notes/07_manuscrito.webp)
 
-*M01–M07: capturas propias recortadas para preservar la privacidad. No se ha reconstruido ninguna cifra ni gráfica.*
+*M01–M07: Mis capturas, recortadas para preservar la privacidad. No he reconstruido ninguna cifra ni gráfica.*
 
 ## Detalles que conviene tener en cuenta
 
 - P03: el intervalo seleccionado en la primera transcripción y la duración que se eliminó después son dos medidas distintas.
-- P06: la captura muestra la secuencia activa 02_EDICION_POR_TEXTO, no permite saber si el mismo resultado se guardó también en la secuencia 03.
+- P06: en mi captura aparece activa la secuencia 02_EDICION_POR_TEXTO. Esta imagen no demuestra si guardé el mismo resultado en la secuencia 03.
 - M06: la gráfica parece conservar los valores anteriores. Esto ocurrió en esta prueba, pero no permite afirmar que suceda siempre.
-- M07: el resultado de la primera suma fue 450 según el estudiante, aunque no aparece completo en la captura.
-- No se anotaron las versiones exactas de Premiere, macOS e iOS.
+- M07: en mi prueba, el resultado de la primera suma fue 450, aunque no aparece completo en la captura.
+- No anoté las versiones exactas de Premiere, macOS e iOS.
