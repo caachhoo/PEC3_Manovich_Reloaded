@@ -5,7 +5,7 @@
 **Álvaro Pérez Cacho** · Cultura Digital · PEC 3  
 Universitat Oberta de Catalunya (UOC) · Diciembre de 2026
 
-> **Versión de trabajo privada.** Queda completar la argumentación personal de los dos casos. Las notas documentales y las evidencias sirven de apoyo para esa redacción.
+> **Versión de trabajo privada.** Las aportaciones personales revisadas están incorporadas. Queda desarrollar la interpretación teórica y la narración de las pruebas a partir de las fuentes y evidencias.
 
 [01. Premiere Pro](#caso-1-premiere-pro) · [02. Math Notes](#caso-2-math-notes) · [Evidencias](EVIDENCIAS.md) · [Referencias](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
 
@@ -29,7 +29,13 @@ En mi experiencia en producción audiovisual, cuando necesitábamos localizar un
 
 *Marco conceptual de consulta:* Manovich (2013), «Comparación entre hibridez y multimedia», «Algoritmos y estructuras de datos» y «Una remezclabilidad profunda». Se analiza la funcionalidad de 2023, no el Premiere histórico que aparece en el libro.
 
-**[Redacción personal pendiente — caso 1. Completar la argumentación desde Manovich y narrar lo que muestran las pruebas. Extensión orientativa: 340 palabras adicionales. La tabla de contexto y los pies de figura son material documental, no sustituyen el ensayo.]**
+#### De la representación a la intervención
+
+Creo que la diferencia entre generar subtítulos y poder editar el vídeo modificando su transcripción es significativa. La edición basada en texto amplía las posibilidades propias del montaje audiovisual y puede ayudar a optimizar los flujos de trabajo y aumentar la productividad.
+
+Además, considero que no se trata solamente de agilizar el montaje, sino también de cambiar la manera de plantearlo. En un documental, por ejemplo, podríamos utilizar las declaraciones transcritas de los entrevistados para localizar las frases que nos interesan y, a partir de ellas, construir el montaje e incorporar imágenes relacionadas con lo que se está diciendo.
+
+**[Pendiente de autor: conectar esta reflexión con la distinción entre multimedia e hibridación de Manovich y explicar la prueba bidireccional a partir de P03–P06. Quedan aproximadamente 241 palabras para alcanzar las 500, sin contar las tablas y pies de figura.]**
 
 #### Evidencias: de la selección al montaje
 
@@ -76,7 +82,11 @@ Sin embargo, considero imprescindible revisar siempre la imagen y el sonido ante
 
 *Marco conceptual de consulta:* Manovich (2013), «Comparación entre apariencia y función» y «La ampliabilidad permanente». El enfoque de la calculadora como superherramienta procede de la orientación del profesor.
 
-**[Redacción personal pendiente — caso 2. Completar la interpretación desde Manovich, explicar la prueba del presupuesto y la escritura a mano, comparar con GeoGebra y valorar la discrepancia gráfica. Extensión orientativa: 451 palabras adicionales. No presentar el desajuste observado como un fallo universal.]**
+#### La escritura como interfaz de cálculo
+
+Escribir las operaciones con el dedo me ha parecido una forma más natural de utilizar la tecnología. Al fin y al cabo, recuperamos el gesto de escribir sobre el papel con un bolígrafo o un lápiz, pero lo trasladamos a la pantalla de un dispositivo.
+
+**[Pendiente de autor: relacionar el gesto de escribir con la ampliación funcional de Manovich; desarrollar la prueba de las variables, la comparación documental con GeoGebra y la discrepancia gráfica. Quedan aproximadamente 358 palabras para alcanzar las 500, sin contar tablas y pies de figura.]**
 
 #### Evidencias: el presupuesto como documento dinámico
 
@@ -118,7 +128,15 @@ Sin embargo, considero imprescindible revisar siempre la imagen y el sonido ante
 
 #### Una utilidad que depende del contexto
 
-Para presupuestos pequeños no considero que Math Notes aporte una ventaja especialmente significativa, puesto que una calculadora convencional permite resolverlos fácilmente. Sin embargo, en presupuestos más elaborados o recurrentes, donde existen diferentes variables y operaciones relacionadas, podría resultar útil disponer de un documento que permita actualizar los resultados automáticamente.
+Para cálculos simples y básicos, no creo que Math Notes cambie demasiado nuestra forma de calcular. La calculadora convencional es una herramienta suficientemente desarrollada para resolverlos. Sin embargo, considero que un documento escrito que recalcula automáticamente sus resultados puede resultar muy útil para operaciones más complejas, como los presupuestos en los que existen diferentes variables y cálculos relacionados.
+
+Confiaría en esta herramienta para elaborar un presupuesto profesional, pero no sin revisar los resultados. Es el mismo criterio que aplico a Premiere Pro: las posibilidades que ofrece el software no eliminan la necesidad de comprobar el resultado final.
+
+---
+
+## Reflexión comparativa
+
+Creo que la evolución del software tiende a integrar cada vez más funciones en una misma herramienta, aunque no considero que esta sea necesariamente la mejor opción en todos los casos. También hay herramientas que, reduciendo el número de funciones y mejorando cada una de ellas, permiten optimizar los resultados y ofrecer un producto más eficaz.
 
 ---
 
