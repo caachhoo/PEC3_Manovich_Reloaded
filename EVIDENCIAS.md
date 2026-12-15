@@ -1,24 +1,24 @@
 # Evidencias del experimento
 
-Capturas aportadas por Álvaro Pérez Cacho (14/12/2026). El vídeo de Premiere es material sintético auxiliar generado con Veo 3.1 mediante Gemini (Google, 2025); no es una grabación real. El vídeo se utilizó con la autorización del profesor, confirmada por el estudiante. El diálogo y el prompt se prepararon con ayuda de ChatGPT. [Declaración de IA](USO_IA.md). Las interfaces pertenecen a sus titulares.
+Estas son las capturas de las pruebas realizadas el 14/12/2026 por Álvaro Pérez Cacho. Para probar Premiere se utilizó un vídeo generado con Gemini (Veo 3.1; Google, 2025), con autorización del profesor, según confirma el estudiante. ChatGPT ayudó a preparar el diálogo y el prompt. [Uso de IA](USO_IA.md). Las interfaces pertenecen a sus respectivos titulares.
 
 [Volver al ensayo](README.md)
 
 **13 capturas de las pruebas:** 6 de Premiere Pro y 7 de Math Notes. Todas están incorporadas a la carpeta `assets`.
 
-[Premiere Pro](#premiere-pro) · [Apple Math Notes](#apple-math-notes) · [Precisiones metodológicas](#precisiones-metodológicas)
+[Premiere Pro](#premiere-pro) · [Apple Math Notes](#apple-math-notes) · [Detalles de las pruebas](#detalles-que-conviene-tener-en-cuenta)
 
 ## Premiere Pro
 
-**Objetivo de la prueba:** distinguir la localización de texto por sus referencias temporales de la edición dinámica de la secuencia.
+**¿Qué quería comprobar?** Si seleccionar o eliminar palabras de una transcripción permite trabajar sobre el vídeo y si, al editar el vídeo, cambia también la transcripción.
 
 | Acción | Resultado observado |
 | :--- | :--- |
-| Seleccionar una frase en la transcripción inicial | Se marca un rango temporal; no se documenta un corte en ese estado (P03). |
+| Seleccionar una frase en la transcripción inicial | Premiere marca la parte del vídeo donde aparece la frase. En esta fase no se realiza un corte (P03). |
 | Activar la edición basada en texto y eliminar una frase | La secuencia queda en 176 de los 240 fotogramas originales (P04–P05). |
 | Eliminar posteriormente un clip directamente desde la línea de tiempo | La transcripción cambia y quedan 66 fotogramas (P06). |
 
-**Medición:** 240 ÷ 24 = 10 s; 176 ÷ 24 ≈ 7,33 s; 66 ÷ 24 = 2,75 s. Las duraciones no miden el tiempo de trabajo ni prueban una ganancia de productividad; son la duración de la secuencia editada.
+**Duración de los vídeos:** a 24 fotogramas por segundo, 240 ÷ 24 = 10 s; 176 ÷ 24 ≈ 7,33 s; 66 ÷ 24 = 2,75 s. Estos datos muestran cómo se reduce la duración del vídeo al editarlo, no cuánto tiempo se ahorra trabajando.
 
 
 ### P01 — Subtítulos por palabra y vídeo original.
@@ -43,7 +43,7 @@ Capturas aportadas por Álvaro Pérez Cacho (14/12/2026). El vídeo de Premiere 
 
 ## Apple Math Notes
 
-**Objetivo de la prueba:** observar cómo las expresiones escritas y las variables modifican resultados relacionados y comprobar la representación gráfica.
+**¿Qué quería comprobar?** Si al cambiar un dato del presupuesto se actualizan los demás cálculos y cómo se comportan las gráficas.
 
 | Variable | Prueba inicial | Modificación de horas | Modificación de tarifa |
 | :--- | ---: | ---: | ---: |
@@ -56,7 +56,7 @@ Capturas aportadas por Álvaro Pérez Cacho (14/12/2026). El vídeo de Premiere 
 
 Modelo de cálculo: **total = horas × tarifa + material + transporte**.
 
-Al modificar directamente la ecuación de 30x + 80 a 45x + 80 se observó un cambio de pendiente. Después, al cambiar la variable tarifa, se esperaba que la recta vinculada pasara por (6, 350), pero en M06 parece conservarse el valor aproximado (6, 260). El presupuesto sí cambió. La [documentación oficial de Apple](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios) indica que las expresiones y gráficas que usan una variable deben actualizarse cuando cambia su valor. La prueba no permite aislar la causa del comportamiento observado.
+Al cambiar directamente la ecuación de 30x + 80 a 45x + 80, la recta cambió de inclinación. Después, al modificar la variable tarifa, la gráfica debería haber mostrado 350 € para seis horas. Sin embargo, en la captura M06 parece seguir marcando aproximadamente 260 €. El total escrito del presupuesto sí cambió. La [documentación oficial de Apple](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios) indica que las operaciones y gráficas vinculadas a una variable se actualizan cuando cambia su valor. No se ha podido determinar la causa de esta diferencia.
 
 
 ### M01 — 4 horas; mano de obra 120; total 200.
@@ -82,10 +82,10 @@ Al modificar directamente la ecuación de 30x + 80 a 45x + 80 se observó un cam
 
 *M01–M07: capturas propias recortadas para preservar la privacidad. No se ha reconstruido ninguna cifra ni gráfica.*
 
-## Precisiones metodológicas
+## Detalles que conviene tener en cuenta
 
-- P03: el rango seleccionado en modo inicial no coincide necesariamente con la duración eliminada después de generar la transcripción dinámica. No confundir ambas medidas.
-- P06: la pestaña activa visible se llama 02_EDICION_POR_TEXTO; no prueba que la secuencia 03 esté guardada con ese estado.
-- M06: la recta parece mantener la pendiente previa. La causa no está aislada; no es una prueba de fallo universal.
-- M07: el alumno confirma 450 para la suma; la captura no muestra ese resultado completo.
-- Versiones exactas de Premiere, macOS e iOS no registradas.
+- P03: el intervalo seleccionado en la primera transcripción y la duración que se eliminó después son dos medidas distintas.
+- P06: la captura muestra la secuencia activa 02_EDICION_POR_TEXTO, no permite saber si el mismo resultado se guardó también en la secuencia 03.
+- M06: la gráfica parece conservar los valores anteriores. Esto ocurrió en esta prueba, pero no permite afirmar que suceda siempre.
+- M07: el resultado de la primera suma fue 450 según el estudiante, aunque no aparece completo en la captura.
+- No se anotaron las versiones exactas de Premiere, macOS e iOS.
