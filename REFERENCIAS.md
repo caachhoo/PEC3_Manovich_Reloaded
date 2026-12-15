@@ -14,7 +14,7 @@ Apartados: «Comparación entre apariencia y función» y «La ampliabilidad per
 
 **A2.** Philpott, E. (2023, 13 de abril). *NAB 2023: Introducing Text-Based Editing in Premiere Pro, Properties panel in After Effects, and much more*. Adobe Blog. [Fuente](https://blog.adobe.com/en/publish/2023/04/13/nab-2023-introducing-text-based-editing-premiere-pro-properties-panel-after-effects-more).
 
-**A3.** Adobe. (s. f.). *Text-Based Editing overview in Premiere*. [Manual](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html).
+**A3.** Adobe. (2026, 7 de enero). *Overview of Text-Based editing*. [Manual](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html).
 
 **A4.** Adobe. (s. f.). *Editar secuencias usando la edición basada en texto en Premiere*. [Manual en castellano](https://helpx.adobe.com/es/premiere/desktop/edit-projects/edit-video-using-text-based-editing/edit-sequences-using-text-based-editing.html).
 
@@ -22,9 +22,9 @@ Apartados: «Comparación entre apariencia y función» y «La ampliabilidad per
 
 **B1.** Apple. (2024, 10 de junio). *iPadOS 18 añade potentes prestaciones de inteligencia y apps diseñadas para el Apple Pencil*. [Apple Newsroom](https://www.apple.com/es/newsroom/2024/06/ipados-18-introduces-powerful-intelligence-features-and-apps-for-apple-pencil/).
 
-**B2.** Apple. (s. f.-a). *Solve math with Math Notes in Calculator on iPhone*. [Manual](https://support.apple.com/en-md/guide/iphone/iph46efa613a/ios).
+**B2.** Apple. (s. f.-a). *Resolver expresiones matemáticas con «Notas matemáticas» en la app Calculadora del iPhone*. [Manual en castellano](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios).
 
-**B3.** Apple. (s. f.-b). *Work with graphs in Math Notes in Calculator on iPhone*. [Manual](https://support.apple.com/en-am/guide/iphone/iph09ad8b507/ios).
+**B3.** Apple. (s. f.-b). *Trabajar con gráficas en «Notas matemáticas» en la app Calculadora del iPhone*. [Manual en castellano](https://support.apple.com/es-es/guide/iphone/iph09ad8b507/ios).
 
 **G1.** GeoGebra. (s. f.). *Vistas*. [Manual en castellano](https://geogebra.github.io/docs/manual/es/Vistas/).
 
@@ -34,4 +34,4 @@ Apartados: «Comparación entre apariencia y función» y «La ampliabilidad per
 
 ---
 
-Documentación web consultada durante la investigación del 14/12/2026. Las guías actuales pueden describir características posteriores al lanzamiento; no atribuirlas sin comprobación a las versiones originales de 2023 o 2024. Las claves de referencia se mantienen temporalmente para facilitar la elaboración del borrador; retirar si no se utilizan en la edición final.
+Documentación web consultada durante la investigación del 14/12/2026 y revisada el 15/12/2026. Las guías actuales pueden describir características posteriores al lanzamiento; no atribuirlas sin comprobación a las versiones originales de 2023 o 2024. Las claves de referencia facilitan la elaboración del borrador; las citas del ensayo se integrarán en formato autor-año.
