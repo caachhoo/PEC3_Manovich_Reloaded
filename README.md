@@ -1,42 +1,57 @@
 # MANOVICH RELOADED
 
-## Cuando escribir deja de ser solamente escribir
+*Cuando escribir deja de ser solamente escribir.*
 
-**Álvaro Pérez Cacho** · Cultura Digital · PEC 3 · Universitat Oberta de Catalunya (UOC)  
-Diciembre de 2026
+**Álvaro Pérez Cacho** · Cultura Digital · PEC 3  
+Universitat Oberta de Catalunya (UOC) · Diciembre de 2026
 
-> **Borrador editorial de trabajo — no publicar todavía.** Las aportaciones personales revisadas están integradas. Los bloques de argumentación que faltan deben ser desarrollados por el estudiante; los datos, pies de figura y referencias están preparados. Las 13 capturas ya están incorporadas al repositorio.
+> **Versión de trabajo privada.** Queda completar la argumentación personal de los dos casos. Las notas documentales y las evidencias sirven de apoyo para esa redacción.
 
-[01 · Premiere Pro](#01--montar-imágenes-editando-palabras) · [02 · Math Notes](#02--un-cuaderno-que-calcula) · [Evidencias](EVIDENCIAS.md) · [Referencias](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
+[01. Premiere Pro](#caso-1-premiere-pro) · [02. Math Notes](#caso-2-math-notes) · [Evidencias](EVIDENCIAS.md) · [Referencias](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
 
-| **01 / EDICIÓN AUDIOVISUAL** | **02 / ESCRITURA Y CÁLCULO** |
+---
+
+## Caso 1: Premiere Pro
+
+### Montar imágenes editando palabras
+
+**Adobe Premiere Pro · Text-Based Editing · 2023**
+
+En mi experiencia en producción audiovisual, cuando necesitábamos localizar una frase concreta dentro de una entrevista, solíamos anotarla en la hoja de script o buscarla manualmente durante el montaje, recordando aproximadamente en qué momento del vídeo se había pronunciado.
+
+#### Contexto y marco de lectura
+
+| Fecha | Fuente documental |
 | :--- | :--- |
-| ![Interfaz de Premiere con texto y línea de tiempo](assets/premiere/05_corte_textual.webp) | ![Presupuesto escrito con resultados automáticos](assets/math-notes/02_presupuesto_modificado.webp) |
-| Premiere Pro — Text-Based Editing (2023) | Apple — Math Notes (2024) |
+| 2021 | Transcripción y subtitulado automáticos: [Philpott (2021)](https://blog.adobe.com/en/publish/2021/07/20/speech-to-text-available-now-in-premiere-pro). |
+| 2023 | Incorporación de operaciones de montaje a través del texto: [Philpott (2023)](https://blog.adobe.com/en/publish/2023/04/13/nab-2023-introducing-text-based-editing-premiere-pro-properties-panel-after-effects-more). |
+| 2026 | Documentación de la sincronización dinámica entre transcripción, códigos de tiempo y clips: [Adobe (2026)](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html). |
 
-*Imágenes de las pruebas propias del 14/12/2026. La imagen del interlocutor en Premiere procede de un vídeo sintético generado con Gemini / Veo 3.1 (Google, 2025), cuyo uso experimental ha sido autorizado por el profesor según confirma el autor; las capturas registran el funcionamiento real del software.*
+*Marco conceptual de consulta:* Manovich (2013), «Comparación entre hibridez y multimedia», «Algoritmos y estructuras de datos» y «Una remezclabilidad profunda». Se analiza la funcionalidad de 2023, no el Premiere histórico que aparece en el libro.
 
-## Introducción
+**[Redacción personal pendiente — caso 1. Completar la argumentación desde Manovich y narrar lo que muestran las pruebas. Extensión orientativa: 340 palabras adicionales. La tabla de contexto y los pies de figura son material documental, no sustituyen el ensayo.]**
 
+#### Evidencias: de la selección al montaje
 
+| Operación | Duración | Captura |
+| :--- | ---: | :--- |
+| Secuencia original | 10,00 s | [P02](assets/premiere/02_transcripcion_estatica.webp) |
+| Eliminación de una frase desde el texto | 7,33 s | [P05](assets/premiere/05_corte_textual.webp) |
+| Eliminación posterior de un clip desde la línea de tiempo | 2,75 s | [P06](assets/premiere/06_corte_timeline.webp) |
 
-| Estado | Duración | Fotogramas (24 fps) |
-| :--- | ---: | ---: |
-| Secuencia original | 10,00 s | 240 |
-| Tras eliminar la frase desde el texto | 7,33 s | 176 |
-| Tras eliminar un fragmento desde la timeline | 2,75 s | 66 |
+*Tabla 1. Resultados de la prueba a 24 fps: 240, 176 y 66 fotogramas, respectivamente. La primera operación redujo la secuencia en 64 fotogramas (2,67 s; 26,7 %).*
 
-*Tabla 1. Datos de las capturas y conversión a segundos; La primera reducción fue de 64 fotogramas (2,67 s, 26,7 %).*
+![Transcripción y línea de tiempo con dos segmentos de vídeo y audio tras el corte](assets/premiere/05_corte_textual.webp)
 
-![Dos segmentos de imagen y sonido y transcripción reducida](assets/premiere/05_corte_textual.webp)
+*Figura 1. Edición desde el texto: duración 00:00:07:08. Captura propia P05, 14/12/2026.*
 
-*Figura 2. Estado tras la edición basada en texto: 00:00:07:08. Captura propia P05; vídeo auxiliar generado con Gemini / Veo 3.1 (Google, 2025).*
+![Tras eliminar un clip, la línea de tiempo y la transcripción muestran un único segmento y la primera frase](assets/premiere/06_corte_timeline.webp)
 
-![Un único segmento de vídeo y audio y una frase](assets/premiere/06_corte_timeline.webp)
+*Figura 2. Edición desde la línea de tiempo: duración 00:00:02:18. Captura propia P06, 14/12/2026. El material audiovisual de ambas figuras se generó con Gemini / Veo 3.1 (Google, 2025). Su uso experimental fue autorizado por el profesor, según confirma el autor.*
 
-*Figura 3. Estado tras la edición en la línea de tiempo: 00:00:02:18. Captura propia P06; vídeo auxiliar generado con Gemini / Veo 3.1 (Google, 2025). Véanse las [evidencias P01–P06](EVIDENCIAS.md#premiere-pro).*
+[Consultar las seis capturas y las precisiones metodológicas](EVIDENCIAS.md#premiere-pro).
 
-### El papel del montador
+#### El papel del montador
 
 Después de realizar la prueba con Text-Based Editing, lo que más me ha sorprendido es que, al seleccionar un fragmento de la transcripción, Premiere identifica directamente su posición en el vídeo y permite trabajar sobre él. Me ha resultado más intuitivo leer el texto que buscar el fragmento en la línea de tiempo, especialmente si pensamos en una entrevista de cuarenta minutos en lugar de un vídeo de diez segundos.
 
@@ -44,19 +59,28 @@ Sin embargo, considero imprescindible revisar siempre la imagen y el sonido ante
 
 ---
 
-## 02 / Un cuaderno que calcula
+## Caso 2: Math Notes
 
-**Apple — Math Notes (2024)**
+### Un cuaderno que calcula
 
-### De la calculadora a la superherramienta
+**Apple · Math Notes · 2024**
 
-**[Pendiente de autor: presentar Math Notes (Apple, 2024; B1) y relacionar el cuaderno escrito con la ampliación de funciones descrita por Manovich (2013), «Comparación entre apariencia y función» y «La ampliabilidad permanente». “Superherramienta” es el enfoque indicado por el profesor, no una cita literal localizada en esta edición.]**
+#### Contexto y marco de lectura
 
-### Cuando las variables cambian el documento
+| Fuente | Aportación |
+| :--- | :--- |
+| [Apple (2024)](https://www.apple.com/es/newsroom/2024/06/ipados-18-introduces-powerful-intelligence-features-and-apps-for-apple-pencil/) | Presentación de Math Notes con iPadOS 18. |
+| [Apple (s. f.-a)](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios) | Expresiones manuscritas y relaciones entre variables y resultados. |
+| [Apple (s. f.-b)](https://support.apple.com/es-es/guide/iphone/iph09ad8b507/ios) | Representación gráfica y actualización al modificar ecuaciones. |
+| [GeoGebra (s. f.)](https://geogebra.github.io/docs/manual/es/Vistas/) | Vínculo dinámico entre representaciones matemáticas. Comparación documental, no experimental. |
 
-**[Pendiente de autor: narrar la prueba del presupuesto ficticio. Explicar qué diferencia una suma aislada de una relación de dependencia entre operaciones escritas (B2).]**
+*Marco conceptual de consulta:* Manovich (2013), «Comparación entre apariencia y función» y «La ampliabilidad permanente». El enfoque de la calculadora como superherramienta procede de la orientación del profesor.
 
-| Variable / resultado | Inicial | Cambio de horas | Cambio de tarifa |
+**[Redacción personal pendiente — caso 2. Completar la interpretación desde Manovich, explicar la prueba del presupuesto y la escritura a mano, comparar con GeoGebra y valorar la discrepancia gráfica. Extensión orientativa: 451 palabras adicionales. No presentar el desajuste observado como un fallo universal.]**
+
+#### Evidencias: el presupuesto como documento dinámico
+
+| Variable o resultado | Inicial | Cambio de horas | Cambio de tarifa |
 | :--- | ---: | ---: | ---: |
 | Horas | 4 | 6 | 6 |
 | Tarifa por hora | 30 € | 30 € | 45 € |
@@ -65,50 +89,41 @@ Sin embargo, considero imprescindible revisar siempre la imagen y el sonido ante
 | Mano de obra | 120 € | 180 € | 270 € |
 | **Total** | **200 €** | **260 €** | **350 €** |
 
-*Tabla 2. Presupuesto ficticio..*
+*Tabla 2..*
 
-| Antes: 4 horas | Después: 6 horas |
+| [Antes: 4 horas](assets/math-notes/01_presupuesto_inicial.webp) | [Después: 6 horas](assets/math-notes/02_presupuesto_modificado.webp) |
 | :--- | :--- |
-| ![Total inicial de 200](assets/math-notes/01_presupuesto_inicial.webp) | ![Total recalculado de 260](assets/math-notes/02_presupuesto_modificado.webp) |
+| ![Presupuesto inicial de 200 euros](assets/math-notes/01_presupuesto_inicial.webp) | ![Presupuesto recalculado a 260 euros](assets/math-notes/02_presupuesto_modificado.webp) |
 
-*Figura 4. Dos estados de la misma nota tras modificar una variable. Capturas propias M01 y M02; recortes para preservar la privacidad.*
+*Figura 3. Dos estados de la nota tras modificar las horas de trabajo. Capturas propias M01 y M02, 14/12/2026. recortes para preservar la privacidad.*
 
-### La escritura a mano también calcula
+![Operación manuscrita 450 por 2 con resultado de 900](assets/math-notes/07_manuscrito.webp)
 
-**[Pendiente de autor: comentar la experiencia de escribir con el dedo. Explicar cómo la interacción conserva el gesto de escribir y añade una operación de cálculo; utilizar la evidencia de 450 × 2 = 900 (B2).]**
+*Figura 4. Operación manuscrita resuelta en el iPhone: 450 × 2 = 900. Captura propia M07, 14/12/2026. El resultado de la suma anterior quedó fuera de cuadro.*
 
-![Multiplicación manuscrita 450 por 2 con resultado 900](assets/math-notes/07_manuscrito.webp)
+#### Un límite de la prueba
 
-*Figura 5. Reconocimiento y resolución de una operación manuscrita. Captura propia M07. Se conserva el recorte original del primer resultado, que no se reconstruye.*
+| Ecuación o cambio | Evidencia |
+| :--- | :--- |
+| y = 30x + 80 | [M03 · Gráfica inicial](assets/math-notes/03_grafica_mac.webp) |
+| y = 45x + 80 | [M04 · Cambio de ecuación](assets/math-notes/04_grafica_iphone.webp) |
+| y = tarifa × x + material + transporte | [M05 · Variables](assets/math-notes/05_grafica_variables.webp) |
+| Tarifa = 45 €/h | [M06 · Desajuste observado](assets/math-notes/06_desajuste.webp) |
 
-### Una comparación necesaria: GeoGebra
+![Nota con total numérico de 350 y gráfica aparentemente correspondiente a la tarifa anterior](assets/math-notes/06_desajuste.webp)
 
-**[Pendiente de autor: comparar el propósito y las vistas dinámicas de GeoGebra (s. f.; G1) con la nota de uso cotidiano. No afirmar que Apple inventó el cálculo dinámico ni que supera a GeoGebra. No hemos experimentado con GeoGebra.]**
+*Figura 5. El presupuesto se recalculó a 350 €, pero la recta parecía conservar la pendiente previa. A seis horas se aprecia un valor gráfico aproximado de 260, no 350. Captura propia M06, 14/12/2026. Aunque Apple (s. f.-a) documenta la actualización de las gráficas vinculadas a variables, la causa de esta discrepancia no se ha aislado. recortes para preservar la privacidad.*
 
-**[Pendiente de autor: interpretar la limitación observada. Aunque la guía de Apple (B3) describe la actualización de gráficas ligadas a variables, el presupuesto cambió a 350 y la recta parecía conservar la pendiente previa. La causa no se ha aislado.]**
+[Consultar las siete capturas y las precisiones metodológicas](EVIDENCIAS.md#apple-math-notes).
 
-![Presupuesto recalculado a 350 y gráfica aparentemente correspondiente a la tarifa anterior](assets/math-notes/06_desajuste.webp)
-
-*Figura 6. Desajuste entre el resultado numérico y la gráfica en la prueba final. Captura propia M06; recortes para preservar la privacidad. A seis horas se aprecia un valor gráfico aproximado de 260, no 350. [Más evidencias M01–M07](EVIDENCIAS.md#apple-math-notes).*
-
-### Una utilidad que depende del contexto
+#### Una utilidad que depende del contexto
 
 Para presupuestos pequeños no considero que Math Notes aporte una ventaja especialmente significativa, puesto que una calculadora convencional permite resolverlos fácilmente. Sin embargo, en presupuestos más elaborados o recurrentes, donde existen diferentes variables y operaciones relacionadas, podría resultar útil disponer de un documento que permita actualizar los resultados automáticamente.
 
 ---
 
-## Conclusión comparativa
+## Referencias y créditos
 
-**[Pendiente de autor: 50–70 palabras. Comparar la transformación de las posibilidades de la escritura con los diferentes niveles de interconexión observados. Evitar afirmar que todos los componentes de cada herramienta están igualmente integrados.]**
+[Referencias bibliográficas completas](REFERENCIAS.md) · [Galería de evidencias](EVIDENCIAS.md) · [Declaración de uso de IA](USO_IA.md)
 
-## Referencias
-
-[Referencias bibliográficas y documentación oficial](REFERENCIAS.md). Sustituir las claves de trabajo por citas autor-año en la redacción final.
-
-## Uso de IA
-
-[Declaración de uso y referencias de IA](USO_IA.md). Herramienta y autorización docente confirmadas por el autor el 15/12/2026.
-
-## Licencia
-
-[Licencia Creative Commons CC BY-SA 4.0](LICENCIA.md), confirmada por el autor. No abarca los materiales de terceros.
+**© 2026 Álvaro Pérez Cacho.** Contenidos originales bajo [CC BY-SA 4.0](LICENCIA.md). Los materiales de terceros están excluidos de esta licencia.
