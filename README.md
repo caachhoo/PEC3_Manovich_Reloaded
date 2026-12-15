@@ -5,8 +5,6 @@
 **Álvaro Pérez Cacho** · Cultura Digital · PEC 3  
 Universitat Oberta de Catalunya (UOC) · Diciembre de 2026
 
-> **Versión de trabajo privada.** Las aportaciones personales revisadas están incorporadas. Queda desarrollar la interpretación teórica y la narración de las pruebas a partir de las fuentes y evidencias.
-
 [01. Premiere Pro](#caso-1-premiere-pro) · [02. Math Notes](#caso-2-math-notes) · [Evidencias](EVIDENCIAS.md) · [Referencias](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
 
 ---
@@ -34,8 +32,6 @@ En mi experiencia en producción audiovisual, cuando necesitábamos localizar un
 Creo que la diferencia entre generar subtítulos y poder editar el vídeo modificando su transcripción es significativa. La edición basada en texto amplía las posibilidades propias del montaje audiovisual y puede ayudar a optimizar los flujos de trabajo y aumentar la productividad.
 
 Además, considero que no se trata solamente de agilizar el montaje, sino también de cambiar la manera de plantearlo. En un documental, por ejemplo, podríamos utilizar las declaraciones transcritas de los entrevistados para localizar las frases que nos interesan y, a partir de ellas, construir el montaje e incorporar imágenes relacionadas con lo que se está diciendo.
-
-**[Pendiente de autor: conectar esta reflexión con la distinción entre multimedia e hibridación de Manovich y explicar la prueba bidireccional a partir de P03–P06. Quedan aproximadamente 241 palabras para alcanzar las 500, sin contar las tablas y pies de figura.]**
 
 #### Evidencias: de la selección al montaje
 
@@ -85,8 +81,6 @@ Sin embargo, considero imprescindible revisar siempre la imagen y el sonido ante
 #### La escritura como interfaz de cálculo
 
 Escribir las operaciones con el dedo me ha parecido una forma más natural de utilizar la tecnología. Al fin y al cabo, recuperamos el gesto de escribir sobre el papel con un bolígrafo o un lápiz, pero lo trasladamos a la pantalla de un dispositivo.
-
-**[Pendiente de autor: relacionar el gesto de escribir con la ampliación funcional de Manovich; desarrollar la prueba de las variables, la comparación documental con GeoGebra y la discrepancia gráfica. Quedan aproximadamente 358 palabras para alcanzar las 500, sin contar tablas y pies de figura.]**
 
 #### Evidencias: el presupuesto como documento dinámico
 
