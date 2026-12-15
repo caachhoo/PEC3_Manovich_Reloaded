@@ -8,8 +8,6 @@ Diciembre de 2026
 
 [Planteamiento](#planteamiento) · [01. Premiere Pro](#caso-1-premiere-pro) · [02. Math Notes](#caso-2-math-notes) · [Reflexión comparativa](#reflexión-comparativa) · [Evidencias](EVIDENCIAS.md) · [Bibliografía](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
 
-
-
 ---
 
 ## Planteamiento
