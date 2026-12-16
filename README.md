@@ -24,7 +24,7 @@ Diciembre de 2026
 
 **¿Qué ocurre cuando herramientas que antes utilizábamos por separado empiezan a trabajar juntas?**
 
-Para entender los dos casos es importante distinguir entre multimedia e hibridación. En «Comparación entre hibridez y multimedia», [Manovich (2013)](REFERENCIAS.md#marco-teórico) diferencia la convivencia de varios medios de la combinación de sus interfaces y técnicas. También propone observar cómo se relacionan los datos. En «Estrategias de hibridación» analiza cómo esa relación cambia nuestra forma de interactuar con los medios. En esta práctica me interesa comprobar si escribir permite realizar acciones sobre otro medio: editar un montaje o actualizar un cálculo.
+Para entender los dos casos es importante distinguir entre multimedia e hibridación. En «Comparación entre hibridez y multimedia», [Manovich (2013)](REFERENCIAS.md#comparación-entre-hibridez-y-multimedia) diferencia la convivencia de varios medios de la combinación de sus interfaces y técnicas. También propone observar cómo se relacionan los datos. En «[Estrategias de hibridación](REFERENCIAS.md#estrategias-de-hibridación)» analiza cómo esa relación cambia nuestra forma de interactuar con los medios. En esta práctica me interesa comprobar si escribir permite realizar acciones sobre otro medio: editar un montaje o actualizar un cálculo.
 
 ---
 
@@ -40,7 +40,7 @@ En 2021, Adobe incorporó Speech to Text a Premiere Pro, una función que convie
 
 #### ¿Dónde se produce la hibridación en Premiere?
 
-En «Estrategias de hibridación», [Manovich (2013)](REFERENCIAS.md#marco-teórico) explica que un medio puede servir como interfaz de otro, es decir, como una forma de acceder a él y trabajar con él. En Premiere, las palabras de la transcripción están vinculadas al momento del vídeo en el que se pronuncian y a los clips del montaje ([Adobe, 2026b](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html)).
+En «Estrategias de hibridación», [Manovich (2013)](REFERENCIAS.md#estrategias-de-hibridación) explica que un medio puede servir como interfaz de otro, es decir, como una forma de acceder a él y trabajar con él. En Premiere, las palabras de la transcripción están vinculadas al momento del vídeo en el que se pronuncian y a los clips del montaje ([Adobe, 2026b](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html)).
 
 Considero que hay una diferencia importante entre generar subtítulos y editar el vídeo desde su transcripción. No se trata solo de mostrar texto junto al vídeo: las operaciones de selección y corte de palabras se trasladan al montaje. El texto no pierde su función anterior, pero adquiere otra: además de representar lo que alguien dice, permite editar el fragmento correspondiente ([Adobe, 2026a](https://helpx.adobe.com/es/premiere/desktop/edit-projects/edit-video-using-text-based-editing/edit-sequences-using-text-based-editing.html)).
 
@@ -88,7 +88,7 @@ Apple presentó Math Notes el 10 de junio de 2024 junto con iPadOS 18. Esta herr
 
 #### ¿Dónde se produce la hibridación en Math Notes?
 
-En «La ampliabilidad permanente», [Manovich (2013)](REFERENCIAS.md#marco-teórico) explica que el software permite incorporar nuevas posibilidades a los medios sin modificar el dispositivo físico. La distinción que plantea en «Comparación entre apariencia y función» me ayuda a entender Math Notes como una superherramienta: conserva la apariencia de un cuaderno, pero reúne la escritura y las técnicas de cálculo. La hibridación está en su conexión: al cambiar un dato escrito que funciona como variable, se actualizan las operaciones vinculadas a él, sin tener que copiar las cifras a una calculadora.
+En «La ampliabilidad permanente», [Manovich (2013)](REFERENCIAS.md#la-ampliabilidad-permanente) explica que el software permite incorporar nuevas posibilidades a los medios sin modificar el dispositivo físico. La distinción que plantea en «[Comparación entre apariencia y función](REFERENCIAS.md#comparación-entre-apariencia-y-función)» me ayuda a entender Math Notes como una superherramienta: conserva la apariencia de un cuaderno, pero reúne la escritura y las técnicas de cálculo. La hibridación está en su conexión: al cambiar un dato escrito que funciona como variable, se actualizan las operaciones vinculadas a él, sin tener que copiar las cifras a una calculadora.
 
 Poder escribir las operaciones con el dedo me ha parecido una manera más natural de utilizar la tecnología. Al fin y al cabo, estamos escribiendo como lo haríamos sobre un papel con un bolígrafo o un lápiz, solo que esta vez la escritura de una operación puede activar su cálculo. Lo que me parece interesante no es tener varias herramientas en una misma aplicación, sino las posibilidades que ofrece su conexión.
 
@@ -142,7 +142,7 @@ Utilizaría esta superherramienta para elaborar presupuestos profesionales que t
 
 ## Conclusión comparativa
 
-En ambos casos, escribir deja de ser solamente escribir: en Premiere permite editar el montaje y en Math Notes permite actualizar los cálculos. Relaciono estos ejemplos con «Una remezclabilidad profunda» de [Manovich (2013)](REFERENCIAS.md#marco-teórico), porque lo que se combina no son solo contenidos, sino técnicas de trabajo. Creo que el software tiende a reunir cada vez más funciones en una misma herramienta, pero no pienso que eso tenga que ser siempre mejor. Personalmente, prefiero un programa con menos funciones, pero que estén bien conectadas entre sí, a otro que tenga muchas y funcionen por separado. Hay herramientas que, precisamente por centrarse en hacer menos cosas y hacerlas mejor, nos permiten obtener mejores resultados.
+En ambos casos, escribir deja de ser solamente escribir: en Premiere permite editar el montaje y en Math Notes permite actualizar los cálculos. Relaciono estos ejemplos con «Una remezclabilidad profunda» de [Manovich (2013)](REFERENCIAS.md#una-remezclabilidad-profunda), porque lo que se combina no son solo contenidos, sino técnicas de trabajo. Creo que el software tiende a reunir cada vez más funciones en una misma herramienta, pero no pienso que eso tenga que ser siempre mejor. Personalmente, prefiero un programa con menos funciones, pero que estén bien conectadas entre sí, a otro que tenga muchas y funcionen por separado. Hay herramientas que, precisamente por centrarse en hacer menos cosas y hacerlas mejor, nos permiten obtener mejores resultados.
 
 | | Premiere Pro | Math Notes |
 | :--- | :--- | :--- |
