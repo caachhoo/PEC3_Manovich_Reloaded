@@ -1,6 +1,6 @@
 # Evidencias del experimento
 
-Aquí recojo las capturas de las pruebas que realicé el 14/12/2026. Para probar Premiere utilicé un vídeo generado con Gemini (Veo 3.1; Google, 2025), con la autorización del profesor. También utilicé ChatGPT como apoyo para preparar el diálogo y el prompt del vídeo. [Uso de IA](USO_IA.md). Las interfaces pertenecen a sus respectivos titulares.
+Aquí recojo las capturas de las pruebas que realicé el 14/12/2026. El material audiovisual de prueba se describe en la [declaración de uso de IA](USO_IA.md). Las interfaces pertenecen a sus respectivos titulares.
 
 [Volver al ensayo](README.md)
 
@@ -39,7 +39,7 @@ Aquí recojo las capturas de las pruebas que realicé el 14/12/2026. Para probar
 ### P06 — Tras eliminar un segmento en timeline, queda la primera frase y duración 00:00:02:18.
 ![Tras eliminar un segmento en timeline, queda la primera frase y duración 00:00:02:18.](assets/premiere/06_corte_timeline.webp)
 
-*P01–P06: capturas propias de Premiere; el personaje visible procede de un vídeo auxiliar generado con Gemini / Veo 3.1 (Google, 2025).*
+*P01–P06: capturas propias de Premiere.*
 
 ## Apple Math Notes
 
@@ -80,7 +80,7 @@ Cuando cambié directamente la ecuación de 30x + 80 a 45x + 80, la recta cambi�
 ### M07 — Dos operaciones manuscritas; 900 visible, primer resultado fuera de cuadro.
 ![Dos operaciones manuscritas; 900 visible, primer resultado fuera de cuadro.](assets/math-notes/07_manuscrito.webp)
 
-*M01–M07: Mis capturas, recortadas para preservar la privacidad. No he reconstruido ninguna cifra ni gráfica.*
+*M01–M07: capturas propias, recortadas para preservar la privacidad. No he reconstruido ninguna cifra ni gráfica.*
 
 ## Detalles que conviene tener en cuenta
 
