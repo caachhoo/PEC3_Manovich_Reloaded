@@ -46,7 +46,7 @@ mgea. (s. f.). *PEC3: Visionando el futuro con las gafas de Manovich* [Modelo de
 
 ## Uso de inteligencia artificial
 
-Además, he seleccionado la portada ilustrativa generada con ChatGPT (OpenAI, 2026) para presentar visualmente los dos casos. Las ilustraciones de las aplicaciones en la portada no son capturas de mis experimentos.
+La portada es ilustrativa; no reproduce capturas de mis experimentos.
 
 [Declaración de uso de IA](USO_IA.md) · [Referencias bibliográficas de las herramientas](USO_IA.md#referencias-de-las-herramientas-utilizadas).
 
