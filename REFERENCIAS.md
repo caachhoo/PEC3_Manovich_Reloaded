@@ -6,7 +6,33 @@
 
 **M1.** Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC. Primera edición digital, diciembre de 2013. ISBN 978-84-9064-022-7. Edición EPUB utilizada en esta práctica. [Ficha del autor](https://manovich.net/index.php/projects/software-takes-command).
 
-Apartados: «Comparación entre apariencia y función» y «La ampliabilidad permanente»; «Comparación entre hibridez y multimedia»; «Estrategias de hibridación»; «Algoritmos y estructuras de datos»; «Una remezclabilidad profunda». Como no he podido comprobar una paginación estable en la edición EPUB, mis citas remiten a los apartados de esta edición digital.
+### Localización de los pasajes citados
+
+La edición digital consultada no contiene marcadores de paginación fija en estos apartados. Las referencias indican la parte, el capítulo y el apartado del índice del EPUB; los números de párrafo son localizadores propios, contados desde el encabezado del apartado, no páginas impresas ni numeración original del libro.
+
+#### Comparación entre apariencia y función
+
+**Parte 1 · La invención del software de medios.** Capítulo «La máquina de medios universal de Alan Kay». Párrafos 12 y 17–18: la semejanza visual con un medio anterior no implica que funcione del mismo modo.
+
+#### La ampliabilidad permanente
+
+**Parte 1 · La invención del software de medios.** Capítulo «La máquina de medios universal de Alan Kay». Párrafos 1–3: incorporación de nuevas propiedades y técnicas mediante software sin modificar el soporte físico.
+
+#### Comparación entre hibridez y multimedia
+
+**Parte 2 · La hibridación y la evolución.** Capítulo «La hibridación». Párrafos 13–19, especialmente el 17: distinción entre la coexistencia de contenidos multimedia y su combinación en medios híbridos.
+
+#### Estrategias de hibridación
+
+**Parte 2 · La hibridación y la evolución.** Capítulo «La hibridación». Párrafos 1–6: técnicas de navegación e interacción, uso de un medio como interfaz de otro y relación entre interfaces y datos.
+
+#### Algoritmos y estructuras de datos
+
+**Parte 2 · La hibridación y la evolución.** Capítulo «La evolución del software». Párrafos 3 y 7–15: técnicas convertidas en algoritmos y estructuras de datos que hacen posible combinar operaciones de medios distintos.
+
+#### Una remezclabilidad profunda
+
+**Parte 3 · El software en acción.** Capítulo «El diseño de medios». Párrafos 3–12, especialmente 8 y 12: distinción entre sumar contenidos o técnicas y combinar técnicas en formas de interacción más profundas.
 
 ## Adobe Premiere Pro
 
