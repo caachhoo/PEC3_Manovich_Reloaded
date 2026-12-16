@@ -10,7 +10,7 @@
 Grado en Multimedia · Universitat Oberta de Catalunya (UOC)  
 Diciembre de 2026
 
-[Planteamiento](#planteamiento) · [01. Premiere Pro](#caso-1-premiere-pro) · [02. Math Notes](#caso-2-math-notes) · [Reflexión comparativa](#reflexión-comparativa) · [Evidencias](EVIDENCIAS.md) · [Bibliografía](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
+[Planteamiento](#planteamiento) · [01. Premiere Pro](#caso-1-premiere-pro) · [02. Math Notes](#caso-2-math-notes) · [Conclusión comparativa](#conclusión-comparativa) · [Evidencias](EVIDENCIAS.md) · [Bibliografía](REFERENCIAS.md) · [Uso de IA](USO_IA.md) · [Licencia](LICENCIA.md)
 
 ---
 
@@ -26,7 +26,7 @@ Diciembre de 2026
 
 **¿Qué ocurre cuando herramientas que antes utilizábamos por separado empiezan a trabajar juntas?**
 
-Para entender los dos casos es importante distinguir entre multimedia e hibridación. En el apartado «Comparación entre hibridez y multimedia», Manovich (2013) explica que no es lo mismo reunir varios medios en un programa que conseguir que estos compartan sus características y formas de trabajar. En «Estrategias de hibridación» también analiza cómo esa relación puede cambiar nuestra forma de interactuar con los medios. Los dos ejemplos de esta práctica permiten observar esa diferencia a través de la escritura: en uno podemos editar un vídeo y en el otro podemos realizar cálculos.
+Para entender los dos casos es importante distinguir entre multimedia e hibridación. En «Comparación entre hibridez y multimedia», [Manovich (2013)](REFERENCIAS.md#marco-teórico) diferencia la convivencia de varios medios de la combinación de sus interfaces y técnicas. También propone observar cómo se relacionan los datos. En «Estrategias de hibridación» analiza cómo esa relación cambia nuestra forma de interactuar con los medios. En esta práctica me interesa comprobar si escribir permite realizar acciones sobre otro medio: editar un montaje o actualizar un cálculo.
 
 ---
 
@@ -40,15 +40,15 @@ En mi experiencia en producción audiovisual, cuando necesitábamos localizar un
 
 En 2021, Adobe incorporó Speech to Text a Premiere Pro, una función que convierte lo que se dice en un vídeo en texto (una transcripción) y facilita la creación de subtítulos ([Philpott, 2021](https://blog.adobe.com/en/publish/2021/07/20/speech-to-text-available-now-in-premiere-pro)). Dos años después, en abril de 2023, presentó Text-Based Editing, que permite utilizar esa transcripción para editar el propio vídeo ([Philpott, 2023](https://blog.adobe.com/en/publish/2023/04/13/nab-2023-introducing-text-based-editing-premiere-pro-properties-panel-after-effects-more)). Aunque Premiere ya existía cuando Manovich publicó su libro, en este caso me centro en esta nueva forma de edición.
 
-#### ¿Qué cambia en la función del texto?
+#### ¿Dónde se produce la hibridación en Premiere?
 
-En «Estrategias de hibridación», Manovich (2013) explica que un medio puede servir como interfaz de otro, es decir, como una forma de acceder a él y trabajar con él. En Premiere, las palabras de la transcripción están vinculadas al momento del vídeo en el que se pronuncian y a los clips del montaje ([Adobe, 2026](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html)).
+En «Estrategias de hibridación», [Manovich (2013)](REFERENCIAS.md#marco-teórico) explica que un medio puede servir como interfaz de otro, es decir, como una forma de acceder a él y trabajar con él. En Premiere, las palabras de la transcripción están vinculadas al momento del vídeo en el que se pronuncian y a los clips del montaje ([Adobe, 2026b](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html)).
 
-Considero que hay una diferencia importante entre generar unos subtítulos y poder modificar el vídeo desde su transcripción. El texto no pierde la función que tenía antes, pero adquiere una nueva: además de permitirnos leer lo que alguien dice, nos permite editar esa parte del vídeo. Creo que esto abre nuevas posibilidades dentro del montaje audiovisual y puede ayudarnos a trabajar de una forma más rápida y productiva.
+Considero que hay una diferencia importante entre generar subtítulos y editar el vídeo desde su transcripción. No se trata solo de mostrar texto junto al vídeo: las operaciones de selección y corte de palabras se trasladan al montaje. El texto no pierde su función anterior, pero adquiere otra: además de representar lo que alguien dice, permite editar el fragmento correspondiente ([Adobe, 2026a](https://helpx.adobe.com/es/premiere/desktop/edit-projects/edit-video-using-text-based-editing/edit-sequences-using-text-based-editing.html)).
 
 #### ¿Qué ocurrió durante la prueba?
 
-Para comprobar cómo funciona, utilicé un vídeo de diez segundos generado con Gemini (Veo 3.1). En la primera transcripción, al seleccionar una frase, Premiere marcaba el fragmento del vídeo correspondiente. Después activé la edición basada en texto y eliminé una frase, dejando el montaje en 7,33 segundos. A continuación hice la prueba al revés: eliminé un fragmento directamente desde la línea de tiempo, donde organizamos los vídeos y audios del montaje, y la transcripción también cambió. El vídeo quedó en 2,75 segundos. Así pude comprobar que la conexión funciona en ambos sentidos. Estas cifras indican la duración del vídeo en cada momento, no el tiempo que tardé en editarlo.
+Para comprobar cómo funciona, utilicé un vídeo de diez segundos generado con Gemini (Veo 3.1). En la primera transcripción, al seleccionar una frase, Premiere marcaba el fragmento del vídeo correspondiente. Después activé la edición basada en texto y eliminé una frase, dejando el montaje en 7,33 segundos. A continuación hice la prueba al revés: eliminé un fragmento directamente desde la línea de tiempo, donde organizamos los vídeos y audios del montaje, y la transcripción también cambió. La secuencia quedó en 2,75 segundos. Así pude comprobar la conexión en ambos sentidos: texto y línea de tiempo actúan sobre la misma secuencia. Estas cifras indican la duración del montaje en cada momento, no el tiempo que tardé en editarlo.
 
 | Operación | Duración | Evidencia |
 | :--- | ---: | :--- |
@@ -66,13 +66,13 @@ Para comprobar cómo funciona, utilicé un vídeo de diez segundos generado con 
 
 [Consultar el registro experimental completo y las seis capturas](EVIDENCIAS.md#premiere-pro).
 
-#### ¿Cómo puede cambiar nuestra forma de montar?
+#### Conclusiones: ¿cómo cambia mi forma de montar?
 
 No creo que esta herramienta sirva únicamente para ahorrar tiempo. También puede cambiar nuestra forma de plantear un montaje. Por ejemplo, si estamos editando un documental, podemos leer las declaraciones de las personas entrevistadas, elegir las frases que nos interesan y empezar a construir el vídeo a partir de ellas, incorporando imágenes que tengan relación con lo que se está contando.
 
 Personalmente, me ha resultado más intuitivo buscar una frase leyendo el texto que intentar encontrarla en la línea de tiempo. En un vídeo de diez segundos puede que la diferencia no sea demasiado grande, pero si estuviéramos trabajando con una entrevista de cuarenta minutos, creo que la búsqueda manual podría resultar bastante pesada.
 
-Aun así, considero imprescindible ver y escuchar el vídeo antes de exportarlo o entregarlo, porque las transcripciones automáticas pueden equivocarse. Para mí, la ventaja está en poder localizar y seleccionar los fragmentos con mayor facilidad, pero la decisión sobre cómo montar el vídeo y la revisión del resultado siguen dependiendo del montador.
+Aun así, considero imprescindible ver y escuchar el vídeo antes de exportarlo o entregarlo, porque las transcripciones automáticas pueden equivocarse. Para mí, la hibridación aporta otra forma de acceder al montaje: puedo localizar y seleccionar los fragmentos leyendo, pero la decisión de cómo montar y la revisión del resultado siguen dependiendo del montador.
 
 [Volver al planteamiento](#planteamiento)
 
@@ -86,15 +86,15 @@ Aun así, considero imprescindible ver y escuchar el vídeo antes de exportarlo 
 
 Para cálculos sencillos, la calculadora habitual me parece suficiente. Lo que sí me parece interesante de Math Notes es disponer de un documento cuyos resultados se actualicen automáticamente, sobre todo al trabajar con presupuestos más complejos.
 
-Apple presentó Math Notes el 10 de junio de 2024 junto con iPadOS 18. Esta herramienta permite escribir operaciones con el teclado o a mano, utilizar variables (valores que podemos cambiar) y crear gráficas dentro de una misma nota ([Apple, 2024](https://www.apple.com/es/newsroom/2024/06/ipados-18-introduces-powerful-intelligence-features-and-apps-for-apple-pencil/)). Según su documentación, cuando cambiamos el valor de una variable también se actualizan las operaciones y las gráficas que dependen de ella ([Apple, s. f.-a](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios)).
+Apple presentó Math Notes el 10 de junio de 2024 junto con iPadOS 18. Esta herramienta permite escribir operaciones con el teclado o a mano, utilizar variables (valores que podemos cambiar) y crear gráficas dentro de una misma nota ([Apple, 2024](https://www.apple.com/es/newsroom/2024/06/ipados-18-introduces-powerful-intelligence-features-and-apps-for-apple-pencil/)). Según su documentación, cuando cambiamos el valor de una variable también se actualizan las operaciones y las gráficas que dependen de ella ([Apple, s. f.](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios)).
 
-#### Escribir como en un papel, pero con nuevas posibilidades
+#### ¿Dónde se produce la hibridación en Math Notes?
 
-En «La ampliabilidad permanente», Manovich (2013) explica que el software permite incorporar nuevas posibilidades a los medios sin tener que modificar el dispositivo físico. También diferencia la apariencia de un medio de las funciones que puede llegar a tener en «Comparación entre apariencia y función». Estas ideas ayudan a entender por qué una nota puede parecerse a un cuaderno convencional y, al mismo tiempo, funcionar como una calculadora. He tenido en cuenta la orientación del profesor para analizar Math Notes como una superherramienta.
+En «La ampliabilidad permanente», [Manovich (2013)](REFERENCIAS.md#marco-teórico) explica que el software permite incorporar nuevas posibilidades a los medios sin modificar el dispositivo físico. La distinción que plantea en «Comparación entre apariencia y función» me ayuda a entender Math Notes como una superherramienta: conserva la apariencia de un cuaderno, pero reúne la escritura y las técnicas de cálculo. La hibridación está en su conexión: al cambiar un dato escrito que funciona como variable, se actualizan las operaciones vinculadas a él, sin tener que copiar las cifras a una calculadora.
 
-Poder escribir las operaciones con el dedo me ha parecido una manera más natural de utilizar la tecnología. Al fin y al cabo, estamos escribiendo como lo haríamos sobre un papel con un bolígrafo o un lápiz, solo que esta vez lo hacemos sobre una pantalla. Creo que Math Notes reúne funciones de varias herramientas, pero lo interesante es que puede ofrecer más posibilidades que cada una de ellas por separado.
+Poder escribir las operaciones con el dedo me ha parecido una manera más natural de utilizar la tecnología. Al fin y al cabo, estamos escribiendo como lo haríamos sobre un papel con un bolígrafo o un lápiz, solo que esta vez la escritura de una operación puede activar su cálculo. Lo que me parece interesante no es tener varias herramientas en una misma aplicación, sino las posibilidades que ofrece su conexión.
 
-#### ¿Cómo lo utilizaría en un proyecto audiovisual?
+#### ¿Cómo lo he comprobado?
 
 Para probar la herramienta, planteé un presupuesto audiovisual ficticio con cuatro datos: las horas de trabajo, el precio por hora, el material y el transporte. Primero cambié las horas de cuatro a seis y el total pasó de 200 a 260 euros. Después aumenté el precio por hora de 30 a 45 euros y el presupuesto se actualizó a 350 euros. No tuve que volver a introducir todas las operaciones. También probé a escribir operaciones a mano: el iPhone resolvió la multiplicación 450 × 2 y mostró 900.
 
@@ -120,7 +120,7 @@ Para probar la herramienta, planteé un presupuesto audiovisual ficticio con cua
 
 Math Notes no es la primera herramienta que relaciona ecuaciones y gráficas. GeoGebra ya permite actualizar una representación cuando cambia la otra ([GeoGebra, s. f.](https://geogebra.github.io/docs/manual/es/Vistas/)). La diferencia de enfoque está en llevar estas posibilidades a una aplicación de notas que podemos utilizar en situaciones cotidianas. Esta comparación se basa en la documentación de GeoGebra, no en una prueba propia.
 
-También probé a crear una gráfica. Al cambiar directamente la ecuación de 30x + 80 a 45x + 80, la inclinación de la recta cambió. Sin embargo, en la prueba con variables, el presupuesto se actualizó a 350 euros, pero la gráfica parecía seguir mostrando los valores anteriores. No pude determinar por qué ocurrió. Por tanto, comprobé que los cálculos se actualizaban correctamente, aunque no pude confirmar que lo mismo sucediera con la última gráfica.
+También probé a crear una gráfica. Al cambiar directamente la ecuación de 30x + 80 a 45x + 80, la inclinación de la recta cambió. Sin embargo, en la prueba con variables, el presupuesto se actualizó a 350 euros, pero la gráfica parecía seguir mostrando los valores anteriores. No pude determinar por qué ocurrió. Por tanto, comprobé la conexión entre las variables y los resultados numéricos, aunque no pude confirmar que la última gráfica se actualizara correctamente. No puedo generalizar ese desajuste a todos los usos de Math Notes.
 
 | Prueba gráfica | Evidencia |
 | :--- | :--- |
@@ -130,9 +130,11 @@ También probé a crear una gráfica. Al cambiar directamente la ecuación de 30
 
 <p align="center"><img src="assets/math-notes/06_desajuste.webp" alt="Nota con total numérico de 350 euros y gráfica aparentemente correspondiente a la tarifa anterior" width="360"></p>
 
-*Figura 5. El presupuesto muestra 350 €, pero para seis horas la gráfica parece indicar unos 260 €. Captura propia M06, 14/12/2026; recortes para preservar la privacidad. Véase el [manual de Apple sobre gráficas](https://support.apple.com/es-es/guide/iphone/iph09ad8b507/ios).*
+*Figura 5. El presupuesto muestra 350 €, pero para seis horas la gráfica parece indicar unos 260 €. Captura propia M06, 14/12/2026; recortes para preservar la privacidad. Véase el [manual de Apple sobre actualización de valores](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios).*
 
-Utilizaría Math Notes para elaborar un presupuesto profesional, especialmente si tengo que modificarlo varias veces. Al igual que en Premiere, considero imprescindible revisar el resultado final.
+#### Conclusiones del caso
+
+Utilizaría esta superherramienta para elaborar presupuestos profesionales que tenga que modificar varias veces: las funciones conectadas permiten trabajar de una manera distinta a la de un cuaderno convencional. Al igual que en Premiere, considero imprescindible revisar el resultado final.
 
 [Consultar el registro experimental completo y las siete capturas](EVIDENCIAS.md#apple-math-notes).
 
@@ -140,15 +142,15 @@ Utilizaría Math Notes para elaborar un presupuesto profesional, especialmente s
 
 ---
 
-## Reflexión comparativa
+## Conclusión comparativa
 
-Creo que el software tiende a reunir cada vez más funciones en una misma herramienta, pero no pienso que eso tenga que ser siempre mejor. Personalmente, prefiero un programa con menos funciones, pero que estén bien conectadas entre sí, a otro que tenga muchas y funcionen por separado. Hay herramientas que, precisamente por centrarse en hacer menos cosas y hacerlas mejor, nos permiten obtener mejores resultados.
+En ambos casos, escribir deja de ser solamente escribir: en Premiere permite editar el montaje y en Math Notes permite actualizar los cálculos. Relaciono estos ejemplos con «Una remezclabilidad profunda» de [Manovich (2013)](REFERENCIAS.md#marco-teórico), porque lo que se combina no son solo contenidos, sino técnicas de trabajo. Creo que el software tiende a reunir cada vez más funciones en una misma herramienta, pero no pienso que eso tenga que ser siempre mejor. Personalmente, prefiero un programa con menos funciones, pero que estén bien conectadas entre sí, a otro que tenga muchas y funcionen por separado. Hay herramientas que, precisamente por centrarse en hacer menos cosas y hacerlas mejor, nos permiten obtener mejores resultados.
 
 | | Premiere Pro | Math Notes |
 | :--- | :--- | :--- |
 | ¿Cómo interactuamos? | Editando palabras | Escribiendo operaciones |
-| ¿Qué se conecta? | Transcripción y montaje | Variables y resultados |
-| ¿Qué nos permite hacer? | Editar el vídeo desde el texto | Actualizar cálculos dentro de una nota |
+| ¿Qué se conecta? | Palabras de la transcripción y clips de la secuencia | Datos escritos (variables) y resultados de las operaciones |
+| ¿Qué nos permite hacer? | Aplicar técnicas de edición de texto al montaje | Reutilizar cálculos al modificar los datos de la nota |
 | ¿Qué debemos revisar? | Posibles errores de transcripción y el montaje final | Los cálculos y su gráfica |
 
 *Comparación de lo que he observado en mis pruebas, sin medir el rendimiento de las aplicaciones.*
