@@ -2,8 +2,6 @@
 
 ![Portada de Manovich Reloaded: Premiere Pro, texto y vídeo; Math Notes, escritura y cálculo.](assets/Manovich%20Reloaded_%20Hibridacio%CC%81n%20Digital.png)
 
-*Portada ilustrativa generada con ChatGPT (OpenAI, 2026). No reproduce capturas de las pruebas.*
-
 *Cuando escribir deja de ser solamente escribir.*
 
 **Álvaro Pérez Cacho** · Cultura Digital · PEC 3  
@@ -22,7 +20,7 @@ Diciembre de 2026
 | **El texto permite modificar el vídeo.** | **La escritura permite calcular.** |
 | Premiere Pro · Text-Based Editing · 2023 | Apple · Math Notes · 2024 |
 
-*Capturas propias de las pruebas, 14/12/2026. El personaje del vídeo procede del material auxiliar generado con Gemini / Veo 3.1 (Google, 2025).*
+*Capturas propias de las pruebas, 14/12/2026.*
 
 **¿Qué ocurre cuando herramientas que antes utilizábamos por separado empiezan a trabajar juntas?**
 
@@ -48,7 +46,7 @@ Considero que hay una diferencia importante entre generar subtítulos y editar e
 
 #### ¿Qué ocurrió durante la prueba?
 
-Para comprobar cómo funciona, utilicé un vídeo de diez segundos generado con Gemini (Veo 3.1). En la primera transcripción, al seleccionar una frase, Premiere marcaba el fragmento del vídeo correspondiente. Después activé la edición basada en texto y eliminé una frase, dejando el montaje en 7,33 segundos. A continuación hice la prueba al revés: eliminé un fragmento directamente desde la línea de tiempo, donde organizamos los vídeos y audios del montaje, y la transcripción también cambió. La secuencia quedó en 2,75 segundos. Así pude comprobar la conexión en ambos sentidos: texto y línea de tiempo actúan sobre la misma secuencia. Estas cifras indican la duración del montaje en cada momento, no el tiempo que tardé en editarlo.
+Para comprobar cómo funciona, utilicé un [vídeo de prueba de diez segundos](USO_IA.md). En la primera transcripción, al seleccionar una frase, Premiere marcaba el fragmento del vídeo correspondiente. Después activé la edición basada en texto y eliminé una frase, dejando el montaje en 7,33 segundos. A continuación hice la prueba al revés: eliminé un fragmento directamente desde la línea de tiempo, donde organizamos los vídeos y audios del montaje, y la transcripción también cambió. La secuencia quedó en 2,75 segundos. Así pude comprobar la conexión en ambos sentidos: texto y línea de tiempo actúan sobre la misma secuencia. Estas cifras indican la duración del montaje en cada momento, no el tiempo que tardé en editarlo.
 
 | Operación | Duración | Evidencia |
 | :--- | ---: | :--- |
@@ -62,7 +60,7 @@ Para comprobar cómo funciona, utilicé un vídeo de diez segundos generado con 
 
 ![Tras eliminar un clip, la línea de tiempo contiene un segmento y la transcripción conserva la primera frase](assets/premiere/06_corte_timeline.webp)
 
-*Figura 2. Del vídeo al texto: al eliminar un clip de la línea de tiempo, también se modifica la transcripción. Duración: 00:00:02:18. Captura propia P06, 14/12/2026. Para realizar esta prueba utilicé un vídeo que generé con Gemini / Veo 3.1 (Google, 2025), con la autorización del profesor.*
+*Figura 2. Del vídeo al texto: al eliminar un clip de la línea de tiempo, también se modifica la transcripción. Duración: 00:00:02:18. Captura propia P06, 14/12/2026.*
 
 [Consultar el registro experimental completo y las seis capturas](EVIDENCIAS.md#premiere-pro).
 
@@ -130,7 +128,7 @@ También probé a crear una gráfica. Al cambiar directamente la ecuación de 30
 
 <p align="center"><img src="assets/math-notes/06_desajuste.webp" alt="Nota con total numérico de 350 euros y gráfica aparentemente correspondiente a la tarifa anterior" width="360"></p>
 
-*Figura 5. El presupuesto muestra 350 €, pero para seis horas la gráfica parece indicar unos 260 €. Captura propia M06, 14/12/2026; recortes para preservar la privacidad. Véase el [manual de Apple sobre actualización de valores](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios).*
+*Figura 5. El presupuesto muestra 350 €, pero para seis horas la gráfica parece indicar unos 260 €. Captura propia M06, 14/12/2026; recorte para preservar la privacidad. Véase el [manual de Apple sobre actualización de valores](https://support.apple.com/es-es/guide/iphone/iph46efa613a/ios).*
 
 #### Conclusiones del caso
 
