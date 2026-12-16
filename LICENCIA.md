@@ -8,7 +8,7 @@ Se pueden compartir y adaptar estos contenidos, incluso con fines comerciales, s
 
 ## Alcance
 
-Esta licencia no incluye las marcas e interfaces de Adobe, Apple o GeoGebra, las citas de otras obras ni los materiales generados o pertenecientes a terceros sobre los que no tenga los derechos correspondientes. Incluyo las capturas para documentar mis pruebas, sin conceder derechos sobre las interfaces que aparecen en ellas. Para probar Premiere utilicé un vídeo generado con Gemini (Veo 3.1, Google). Explico su uso en [USO_IA.md](USO_IA.md). No distribuyo el EPUB de Manovich en el repositorio.
+Esta licencia no incluye las marcas e interfaces de Adobe, Apple o GeoGebra, las citas de otras obras ni los materiales generados o pertenecientes a terceros sobre los que no tenga los derechos correspondientes. Incluyo las capturas para documentar mis pruebas, sin conceder derechos sobre las interfaces que aparecen en ellas. El origen del vídeo auxiliar utilizado en Premiere se documenta en [USO_IA.md](USO_IA.md). No distribuyo el EPUB de Manovich en el repositorio.
 
 **Atribución sugerida:** Pérez Cacho, Álvaro (2026). *Manovich Reloaded: cuando escribir deja de ser solamente escribir*. PEC 3, Cultura Digital, UOC. [Repositorio](https://github.com/caachhoo/PEC3_Manovich_Reloaded). CC BY-SA 4.0 (contenidos originales).
 
